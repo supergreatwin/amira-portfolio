@@ -176,6 +176,10 @@ for (const directory of ['', 'ar', 'the-process']) {
       if(ar)html=html.replaceAll('aria-label="Featured sections"','aria-label="الأقسام الرئيسية"')
         .replaceAll('aria-label="Site navigation"','aria-label="التنقل في الموقع"');
       html = html.replace(/<footer\b[\s\S]*?<\/footer>/i,approvedShell.footers[ar?'ar':'en']);
+      // Compact accessible return control; preserve the existing scroll handler.
+      if (!/^(?:editorial|content-studio|education-studio)\.html$/.test(file)) {
+        html = html.replace(/<button\b([^>]*\bid="scrollTop"[^>]*)>[\s\S]*?<\/button>/gi, (_, attrs) => '<button'+attrs.replace(/\saria-label="[^"]*"/g,'')+' aria-label="'+(ar?'العودة إلى أعلى الصفحة':'Back to top')+'" title="'+(ar?'العودة إلى أعلى الصفحة':'Back to top')+'">↑</button>');
+      }
       // The persistent header provides the section navigation and the home link.
       html = html.replace(/<a\b[^>]*class="[^"]*\b(?:film-page-back|back-link|studio-back)\b[^"]*"[^>]*>[\s\S]*?<\/a>/gi,'');
       // Old scripts owned a competing header, theme or design mode.
@@ -205,6 +209,7 @@ for (const directory of ['', 'ar', 'the-process']) {
       html = applySocialPreview(html, file, directory === 'ar');
       html = directPublicLinks(html, path, publicPaths);
       html = responsivePhotography(html, photoPreviews);
+      html = html.replaceAll('Goethe Institute','Goethe-Institut');
       if (['film.html', 'collection.html'].includes(file)) html = html.replace(/<\/head>/i, '<script defer src="' + prefix + 'cms-route-meta.js?v=' + assetRevisions['cms-route-meta.js'] + '"></script></head>');
     }
     // Apply the branded canonical domain to public HTML and discovery files.

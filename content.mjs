@@ -26,7 +26,7 @@ export const locales = {
   },
 };
 
-const productionPartners = 'IMS, Nazra Films, Goethe Institute, Red Star';
+const productionPartners = 'IMS, Nazra Films, Goethe-Institut, Red Star';
 const productionPartnersAr = 'آي إم إس، نظرة فيلمز، معهد غوته، وريد ستار';
 
 export const films = [
@@ -34,7 +34,7 @@ export const films = [
     id: 'sweet-and-salty', title: 'Sweet & Salty', posterWidth: 636, genre: 'Collaborative documentary', year: 2025, seconds: 2483,
     excerpt: 'Two strangers in Cairo pursue dreams rooted in their love of food.',
     synopsis: 'From the heart of Cairo, Nabil and Somaya are strangers pursuing dreams rooted in their love of food. Though their paths are different, their stories echo one another. Each navigates the delicate space between ambition and circumstance, shaped by memory, sacrifice, and the people who surround them.',
-    credits: [['Co-directed by', 'Amira Abdel-Fadil & Sarah El Halawany'], ['Production', 'Nazra Films, Goethe Institute, IMS, Red Star']],
+    credits: [['Co-directed by', 'Amira Abdel-Fadil & Sarah El Halawany'], ['Production', 'Nazra Films, Goethe-Institut, IMS, Red Star']],
     creditsAr: [['إخراج مشترك', 'أميرة عبد الفضيل وسارة الحلواني'], ['الإنتاج', 'نظرة فيلمز، معهد غوته، آي إم إس، وريد ستار']],
     stills: [
       ['sweet-and-salty-01.jpg', 1440, 790, 'Somaya laughing at a table'],
@@ -103,7 +103,7 @@ export const films = [
 export const collaborations = [
   {
     title: 'Sweet & Salty', titleAr: 'حلو وحادق',
-    description: 'Co-directed with Sarah El Halawany. Production credits include Nazra Films, Goethe Institute, IMS, and Red Star.',
+    description: 'Co-directed with Sarah El Halawany. Production credits include Nazra Films, Goethe-Institut, IMS, and Red Star.',
     descriptionAr: 'إخراج مشترك مع سارة الحلواني. وتضم جهات الإنتاج نظرة فيلمز، ومعهد غوته، وآي إم إس، وريد ستار.',
   },
   {
@@ -114,7 +114,7 @@ export const collaborations = [
   },
   {
     title: 'Mamina', titleAr: 'مامينا',
-    description: 'Production: IMS, Nazra Films, Goethe Institute, and Red Star. Cinematography by Menna Ahmed, editing by Hisham Abdelrazek, and sound by Mohab Ezz.',
+    description: 'Production: IMS, Nazra Films, Goethe-Institut, and Red Star. Cinematography by Menna Ahmed, editing by Hisham Abdelrazek, and sound by Mohab Ezz.',
     descriptionAr: 'الإنتاج: آي إم إس، ونظرة فيلمز، ومعهد غوته، وريد ستار. تصوير منّة أحمد، ومونتاج هشام عبد الرازق، وتصميم ومزج الصوت لمهاب عز.',
   },
   {

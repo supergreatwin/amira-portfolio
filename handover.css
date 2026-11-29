@@ -67,10 +67,10 @@ button,input,textarea,select{font-family:inherit}
 #canvas .content .content{width:100%;margin-inline:0}
 #canvas h1,#canvas h2,#canvas h3,#canvas h4,#canvas button,#canvas .filled,#canvas .outlined{font-family:var(--font-body)}
 #canvas h1 em,#canvas h2 em,#canvas h3 em,#canvas .testimonial-quote{font-family:var(--font-literary)}
-#canvas main p,#canvas main li,#canvas main dd,#canvas .testimonial-quote p,#canvas .feature-description{ text-align:justify;text-justify:inter-word;hyphens:auto;overflow-wrap:break-word }
+#canvas main p,#canvas main li,#canvas main dd,#canvas .testimonial-quote p,#canvas .feature-description{ text-align:start;text-justify:auto;hyphens:none;overflow-wrap:break-word }
 #canvas main :is(.eyebrow,.hero-kicker,.hero-intro,.archive-tag,.film-meta,.film-page-meta,.mobile-film-meta,.special-kicker,.film-index-note,.letter-note,.fact-note){text-align:start;hyphens:none}
 #canvas #page-home .hero-kicker,#canvas #page-home .hero-intro{text-align:center}
-#canvas .prose p,#canvas .film-page-copy p,#canvas .recognition-entry p:not(.archive-tag),#canvas .testimonial-entry .testimonial-quote p{text-align:justify}
+#canvas .prose p,#canvas .film-page-copy p,#canvas .recognition-entry p:not(.archive-tag),#canvas .testimonial-entry .testimonial-quote p{text-align:start}
 #canvas :is(.filled,.outlined,.mini-link,.film-trailer-button,[data-trailer],[data-tally-form]){display:inline-flex;align-items:center;justify-content:center;gap:.5em;vertical-align:middle;line-height:1.35;text-align:center;max-width:100%;min-height:44px}
 #canvas :is(.filled,.outlined,[data-trailer],[data-tally-form]){padding:11px 18px}
 #canvas .hero-cta{align-items:stretch}
@@ -141,3 +141,34 @@ body[data-cms-kind=film] .cms-stills figure.cms-still{cursor:default}
 #canvas .contact-channels a{display:inline-flex;align-items:center;min-height:44px;padding:8px 0;color:var(--wine);font-weight:600;border-bottom:1px solid var(--wine);overflow-wrap:anywhere}
 #canvas .header-primary-links a[aria-current=location]{color:var(--wine);border-bottom-color:var(--wine)}
 #canvas .nav-popover a[aria-current=location]{color:var(--wine)}
+
+/* Final public-facing editorial polish. */
+html[lang="en"] #canvas main :is(p,li,dd,figcaption,h1,h2,h3,h4,label,button,a),
+html[lang="en"] #canvas .prose,
+html[lang="en"] #filmDialog :is(p,dd,h2,h3,button,a),
+html[lang="en"] .education-announcement :is(p,label,button,a){hyphens:none;word-break:normal}
+html[lang="en"] #canvas main :is(.prose,.film-page-copy,.diary-intro-text,.diary-reflection,.diary-photo figcaption){text-align:left;text-justify:auto}
+html[lang="en"] .education-announcement__body{text-align:left;text-justify:auto;hyphens:none}
+#canvas #page-notes .studio-section-head{display:block;margin:0 0 20px}
+#canvas #page-notes .studio-section-head h2{margin:0 0 10px}
+#canvas #page-notes .studio-section-head p{margin:0;max-width:65ch}
+#canvas #page-notes .studio-embed-wrap.studio-newsletter-embed{box-sizing:border-box;width:100%;max-width:600px;margin-inline:0;padding:0;border:0;background:transparent;overflow:visible}
+#canvas #page-notes .fn-form{box-sizing:border-box;max-width:100%;margin-inline:0;background:transparent;border:0;padding:0}
+#canvas #page-notes .fn-privacy{max-width:100%;margin:12px 0 0;text-align:start}
+#canvas #page-notes .fn-unsubscribe{max-width:100%;margin-inline:0}
+#canvas .photography-collection>span{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;min-width:0;line-height:1.4}
+#canvas .photography-collection>span .icon{width:1em;height:1em;flex:0 0 1em;margin-block-start:.2em}
+@media(min-width:601px){
+ #canvas .showcase-name{gap:12px;align-items:flex-start}
+ #canvas .showcase-name .showcase-arrow{flex:0 0 auto;align-self:flex-start;line-height:1.14}
+}
+@media(min-width:801px){
+ #canvas #page-home .home-beyond{align-items:center}
+ #canvas #page-home .home-beyond .home-feature-copy{align-self:center;min-width:0}
+}
+#canvas .diary-begin{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:44px;padding:10px 16px;border:1px solid var(--wine);border-radius:0;color:var(--wine);text-decoration:none}
+#canvas .diary-begin:hover{background:var(--soft)}
+#canvas .diary-begin:focus-visible,.scroll-top:focus-visible{outline:2px solid var(--wine);outline-offset:3px}
+.scroll-top{display:grid;place-items:center;box-sizing:border-box;width:44px;height:44px;padding:0;box-shadow:none;right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));font-size:18px;line-height:1}
+.scroll-top .amira-ui-icon{width:20px;height:20px}
+@media(min-width:1051px) and (max-width:1200px){#canvas .header-primary-links{gap:4px}#canvas .header-primary-links a{padding-inline:7px}}
