@@ -152,10 +152,15 @@ html[lang="en"] .education-announcement__body{text-align:left;text-justify:auto;
 #canvas #page-notes .studio-section-head{display:block;margin:0 0 20px}
 #canvas #page-notes .studio-section-head h2{margin:0 0 10px}
 #canvas #page-notes .studio-section-head p{margin:0;max-width:65ch}
-#canvas #page-notes .studio-embed-wrap.studio-newsletter-embed{box-sizing:border-box;width:100%;max-width:600px;margin-inline:0;padding:0;border:0;background:transparent;overflow:visible}
-#canvas #page-notes .fn-form{box-sizing:border-box;max-width:100%;margin-inline:0;background:transparent;border:0;padding:0}
-#canvas #page-notes .fn-privacy{max-width:100%;margin:12px 0 0;text-align:start}
+#canvas #page-notes .notebook-signup{box-sizing:border-box;width:min(100%,600px);min-width:0;max-width:100%;margin-inline:0 auto;padding:0;border:0;background:transparent;box-shadow:none;overflow:visible}
+#canvas #page-notes .notebook-signup .fn-form{box-sizing:border-box;width:100%;max-width:100%;margin:0;background:transparent;border:0;padding:0;box-shadow:none;color:var(--ink)}
+#canvas #page-notes .notebook-signup .fn-privacy{display:block;box-sizing:border-box;width:100%;max-width:100%;margin:12px 0 0;padding:0;text-align:start;color:var(--muted);background:transparent;border:0;box-shadow:none}
 #canvas #page-notes .fn-unsubscribe{max-width:100%;margin-inline:0}
+html[lang=ar] #canvas #page-notes #newsletter .notebook-signup{direction:rtl;margin-inline:0 auto}
+html[lang=ar] #canvas #page-notes #newsletter .notebook-signup .fn-privacy{direction:rtl;text-align:right}
+html[lang=en] #canvas #page-notes #newsletter .notebook-signup .fn-privacy{direction:ltr;text-align:left}
+#canvas #page-notes .notebook-signup .fn-input{background:var(--paper);color:var(--ink);border-color:var(--border)}
+#canvas #page-notes .notebook-signup .fn-input::placeholder{color:var(--muted);opacity:1}
 #canvas .photography-collection>span{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;min-width:0;line-height:1.4}
 #canvas .photography-collection>span .icon{width:1em;height:1em;flex:0 0 1em;margin-block-start:.2em}
 @media(min-width:601px){
@@ -163,8 +168,9 @@ html[lang="en"] .education-announcement__body{text-align:left;text-justify:auto;
  #canvas .showcase-name .showcase-arrow{flex:0 0 auto;align-self:flex-start;line-height:1.14}
 }
 @media(min-width:801px){
- #canvas #page-home .home-beyond{align-items:center}
- #canvas #page-home .home-beyond .home-feature-copy{align-self:center;min-width:0}
+ #canvas:not(.mobile) #page-home .home-beyond{align-items:center;align-content:center}
+ #canvas:not(.mobile) #page-home .home-beyond > .home-feature-copy{align-self:center;min-width:0;margin-block:0;padding-block:0}
+ #canvas:not(.mobile) #page-home .home-beyond > figure{align-self:center;margin-block:0}
 }
 #canvas .diary-begin{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:44px;padding:10px 16px;border:1px solid var(--wine);border-radius:0;color:var(--wine);text-decoration:none}
 #canvas .diary-begin:hover{background:var(--soft)}

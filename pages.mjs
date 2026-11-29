@@ -24,7 +24,7 @@ const verificationFile = /^google[a-z0-9]+\.html$/i;
 const approvedShell = JSON.parse(await readFile(join(root, 'approved-shell.json'), 'utf8'));
 const publicPaths = new Set([...((await readFile(join(root, 'sitemap.xml'), 'utf8')).matchAll(/<loc>([^<]+)<\/loc>/g))].map(match => new URL(match[1]).pathname));
 const photoPreviews = JSON.parse(await readFile(join(root, 'assets/optimized/photography/manifest.json'), 'utf8'));
-const assetRevisions = Object.fromEntries(await Promise.all(['privacy-controls.js','approved-classic.css','handover.css','approved-classic.js','cms-display.js','cms-route-meta.js','field-notes-native.js','theme-init.js','education-announcement.css','education-announcement.js','days-with-amira.css','days-with-amira.js','days-with-amira-editor.js','days-with-amira-editor.css'].map(async file=>[file,createHash('sha256').update(await readFile(join(root,file))).digest('hex').slice(0,12)])));
+const assetRevisions = Object.fromEntries(await Promise.all(['privacy-controls.js','approved-classic.css','handover.css','approved-classic.js','cms-display.js','cms-route-meta.js','field-notes-native.js','field-notes-native.css','theme-init.js','education-announcement.css','education-announcement.js','days-with-amira.css','days-with-amira.js','days-with-amira-editor.js','days-with-amira-editor.css'].map(async file=>[file,createHash('sha256').update(await readFile(join(root,file))).digest('hex').slice(0,12)])));
 
 // Common header for inner pages; preserve deliberately authored photographic home headers.
 // The private educational pages keep their existing Supabase authorization.
@@ -202,6 +202,7 @@ for (const directory of ['', 'ar', 'the-process']) {
         if (html.includes('data-field-notes-form')) html=html.replace(/<\/head>/i,'<link rel="stylesheet" href="'+prefix+'field-notes-native.css?v=1"><script defer src="'+prefix+'field-notes-native.js?v='+assetRevisions['field-notes-native.js']+'"></script></head>');
       }
       html=html.replace(/field-notes-native\.js(?:\?v=[a-zA-Z0-9]+)?"/g,'field-notes-native.js?v='+assetRevisions['field-notes-native.js']+'"');
+      html=html.replace(/field-notes-native\.css(?:\?v=[a-zA-Z0-9]+)?"/g,'field-notes-native.css?v='+assetRevisions['field-notes-native.css']+'"');
       for (const [asset,hash] of Object.entries(assetRevisions)) html=html.replaceAll(asset+'"',asset+'?v='+hash+'"');
     }
     if (isDocument && (directory === '' || directory === 'ar')) {
