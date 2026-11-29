@@ -1,0 +1,3922 @@
+{
+  "assets/photography/alexandria/01.jpg": {
+    "originalSha256": "223431eb62a5c5b8290604b5bf7f07ea05302145568f848407ecd8b8ffad5754",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 117009,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/01-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 23946
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/01.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 42024
+      }
+    ]
+  },
+  "assets/photography/alexandria/02.jpg": {
+    "originalSha256": "28265b9544c6feddc20ef237e0356f56d5a38463d4a8134ee5816157c2b632c3",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 97952,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/02-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 21326
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/02.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 37572
+      }
+    ]
+  },
+  "assets/photography/alexandria/03.jpg": {
+    "originalSha256": "6c6e4cc7b4dc9f549054ff7d5d50399ec94591ea6860b4f0025d9ca51996f1dd",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 173779,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/03-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 42574
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/03.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 67262
+      }
+    ]
+  },
+  "assets/photography/alexandria/04.jpg": {
+    "originalSha256": "cd862512396f15a9ee59c5df167884d823a9bc79f4e1f416af70e83b68175581",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 85764,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/04-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 15742
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/04.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 26200
+      }
+    ]
+  },
+  "assets/photography/alexandria/05.jpg": {
+    "originalSha256": "b3326186092037a1026cffae63a7e353cad8ea28804553ce500645fe29ce043c",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 226929,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/05-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 57754
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/05.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 99512
+      }
+    ]
+  },
+  "assets/photography/alexandria/06.jpg": {
+    "originalSha256": "c0065b482c9af23fb69259e0338ae0dc91889e32e15a68d1c7ecde11c2c37882",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 221496,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/06-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 58228
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/06.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 97850
+      }
+    ]
+  },
+  "assets/photography/alexandria/07.jpg": {
+    "originalSha256": "6de76177929ee234dc7d485b28e3d437c91ff38d924783412888a3b163058767",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 225114,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/07-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 55348
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/07.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 96486
+      }
+    ]
+  },
+  "assets/photography/alexandria/08.jpg": {
+    "originalSha256": "891df75dcf57dde7a0441deb7a6ec2c6afb07becc6b23b681aef8c2cbc55b097",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 260218,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/08-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 67410
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/08.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 110860
+      }
+    ]
+  },
+  "assets/photography/alexandria/09.jpg": {
+    "originalSha256": "0abb43b6266dbaf5fa5748001d141732ca6d766ff1a1a4c4e1fdb95326b0137a",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 181063,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/09-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 40818
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/09.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 68918
+      }
+    ]
+  },
+  "assets/photography/alexandria/10.jpg": {
+    "originalSha256": "6be8ac37620a6443258043546bfa7fab7efd5e651076f4c5fc80406e8986db1b",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 177438,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/10-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 42754
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/10.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 70018
+      }
+    ]
+  },
+  "assets/photography/alexandria/11.jpg": {
+    "originalSha256": "10aa5130c4e0e96b356a13d7a7bdd9035b673ccb51da7b4eb21a00f19b011019",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 357012,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/11-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 103580
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/11.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 186730
+      }
+    ]
+  },
+  "assets/photography/alexandria/12.jpg": {
+    "originalSha256": "714d6d6dc066335b7e80b9ffc83582ead0f22d37b6dcabb8de3939c3fe31c660",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 253808,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/12-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 63698
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/12.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 116034
+      }
+    ]
+  },
+  "assets/photography/alexandria/13.jpg": {
+    "originalSha256": "09592c6a24b4861e244d621c4a3ffcf6aba9469d9758cc969a0eb8a2479321f6",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 176706,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/13-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 41232
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/13.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 64332
+      }
+    ]
+  },
+  "assets/photography/alexandria/14.jpg": {
+    "originalSha256": "91b236e2b75bf601cb5d5d284107410bb2db58d4fba2976a3f2175964368d342",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 271467,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/14-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 74510
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/14.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 132234
+      }
+    ]
+  },
+  "assets/photography/alexandria/15.jpg": {
+    "originalSha256": "08ee3459a72fbe332e548dd78dbcca15f42f75b8a85939169bf9627bb4d73eda",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 196092,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/15-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 50316
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/15.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 78274
+      }
+    ]
+  },
+  "assets/photography/alexandria/16.jpg": {
+    "originalSha256": "028f40bc38928d7da1fa837caaf33d1db06afa70356c4336e42e9bef7cd9b8dd",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 289983,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/16-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 77452
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/16.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 140480
+      }
+    ]
+  },
+  "assets/photography/alexandria/17.jpg": {
+    "originalSha256": "d2e799fe792348f857ee3db7989c92861a2d4dfbd065c48bdc0c0d59a6196a72",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 143399,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/17-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 34956
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/17.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 56172
+      }
+    ]
+  },
+  "assets/photography/alexandria/18.jpg": {
+    "originalSha256": "f052bc0cd97686781d82bf659f02e71833af56fd0008c80143da9f65b0257dbf",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 174555,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/18-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 42796
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/18.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 71354
+      }
+    ]
+  },
+  "assets/photography/alexandria/19.jpg": {
+    "originalSha256": "84e4be8043cae894ee273de6909f9e43116f3a1f9da96a04b2e986a6dfbecb01",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 112858,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/19-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 22982
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/19.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 41926
+      }
+    ]
+  },
+  "assets/photography/alexandria/20.jpg": {
+    "originalSha256": "c4967f6d8701c04d14f1fa4afd14a73af4a3315e2889b75184bcbca0688ed460",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 184413,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/20-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 41896
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/20.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 71490
+      }
+    ]
+  },
+  "assets/photography/alexandria/21.jpg": {
+    "originalSha256": "ee0f1c4c085fd007c077fc4d662cc6fe5f72990374b989cd05f3ceee693624d8",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 132875,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/21-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 36488
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/21.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 62200
+      }
+    ]
+  },
+  "assets/photography/alexandria/22.jpg": {
+    "originalSha256": "3b780e764e55b88aae303e06b7ad44dfc486ee89631f55ad73859461b6d51c2e",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 158423,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/22-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 49612
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/22.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 77904
+      }
+    ]
+  },
+  "assets/photography/alexandria/23.jpg": {
+    "originalSha256": "3497a10eb77904bfba0506e47818177c5dda1ae2068e141eff29964ce43de3d5",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 152171,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/23-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 40804
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/23.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 71202
+      }
+    ]
+  },
+  "assets/photography/alexandria/24.jpg": {
+    "originalSha256": "70462586e1eb815a83a1e4063dff7454289eb8c0ea31f72c32e255b292be427e",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 104043,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/24-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 27096
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/24.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 45182
+      }
+    ]
+  },
+  "assets/photography/alexandria/25.jpg": {
+    "originalSha256": "3932b070538778075d72db7e3ea92b39dec5163235b9abe5e36420c230b3207f",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 211557,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/25-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 64132
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/25.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 105220
+      }
+    ]
+  },
+  "assets/photography/alexandria/26.jpg": {
+    "originalSha256": "cf5a662705d164dabeb11b75a4b7e3ea37cd8cfdf9c5047d8cd104e9b02508ec",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 164069,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/26-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 49170
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/26.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 74022
+      }
+    ]
+  },
+  "assets/photography/alexandria/27.jpg": {
+    "originalSha256": "f859d5592dd534c6504abd10c41aadc43e9320f042249928a0013ee7e1227de3",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 164816,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/27-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 50450
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/27.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 81218
+      }
+    ]
+  },
+  "assets/photography/alexandria/28.jpg": {
+    "originalSha256": "af8d33b1415effbc55eccacc463b704aaded67508e8cb49f485dfd01cd1a546f",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 141910,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/28-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 41252
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/28.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 64524
+      }
+    ]
+  },
+  "assets/photography/alexandria/29.jpg": {
+    "originalSha256": "44f02650cb7f52b5495565729304735b8d1c1865bdde0fd54d848ed3777502cb",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 248107,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/29-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 77530
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/29.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 123464
+      }
+    ]
+  },
+  "assets/photography/alexandria/30.jpg": {
+    "originalSha256": "927a4743d8ca8df49ee02022148cab31b9d7810cfc8d1025473ae5e33ff3976b",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 120220,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/30-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 33332
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/30.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 55284
+      }
+    ]
+  },
+  "assets/photography/alexandria/31.jpg": {
+    "originalSha256": "9af0f134d934ca7301e1f9cf7f1b279c2fb28583293dc6b620d8f713905f014e",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 144574,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/31-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 42850
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/31.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 69624
+      }
+    ]
+  },
+  "assets/photography/alexandria/32.jpg": {
+    "originalSha256": "20e0edfb9460e8cb73ed0b60c5dda45777b7bb1b7730deb2ffc039c145cb2d25",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 86228,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/32-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 19468
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/32.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 33036
+      }
+    ]
+  },
+  "assets/photography/alexandria/33.jpg": {
+    "originalSha256": "7dc4e8a2eaca866a8836a78332f3ea7fe599bb8beddfc69fe6b9c41cd34100df",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 109120,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/33-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 31064
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/33.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 47174
+      }
+    ]
+  },
+  "assets/photography/alexandria/34.jpg": {
+    "originalSha256": "879bd2fcb9a884c192b81f0fd80be26f447e3c8f35ae28618ba154f4bcb1f933",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 83142,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/34-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 19284
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/34.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 32388
+      }
+    ]
+  },
+  "assets/photography/alexandria/35.jpg": {
+    "originalSha256": "08b44b02f8001fde6da82f5f4056103e2824d45a08c1e5242bed5e22ccbf9eab",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 155358,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/35-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 47132
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/35.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 75502
+      }
+    ]
+  },
+  "assets/photography/alexandria/36.jpg": {
+    "originalSha256": "c64b6b9dd0b7a02aaf060c39d41b048b35b7a3a534be8bd3952b47c1375773d2",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 58235,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/36-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 12962
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/36.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 22036
+      }
+    ]
+  },
+  "assets/photography/alexandria/37.jpg": {
+    "originalSha256": "fb8db703e36b3ff3add120103f8b14f60340ffbeef79b4c1473a0598db7c786b",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 245998,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/37-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 62522
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/37.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 144840
+      }
+    ]
+  },
+  "assets/photography/alexandria/38.jpg": {
+    "originalSha256": "1867eb49c00041efe8c18491a369e5a1120104799106fb792b5e92258aac74d3",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 71793,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/38-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 16140
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/38.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 26774
+      }
+    ]
+  },
+  "assets/photography/alexandria/39.jpg": {
+    "originalSha256": "8dd8c4640cfd81c29e6b4431b33b398eef56d496312df8ca90cc535115ac6558",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 100836,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/39-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 26750
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/39.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 45230
+      }
+    ]
+  },
+  "assets/photography/alexandria/40.jpg": {
+    "originalSha256": "5238ea3505a6a6ea6b5d0b64e66cb27abe753f0c9411004c9fabdd12a3d611a8",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 175790,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/40-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 48426
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/40.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 85362
+      }
+    ]
+  },
+  "assets/photography/alexandria/41.jpg": {
+    "originalSha256": "9c060478981147cc13e12233afbcb87e096ba0327c11310290a3bff26bd13c1a",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 82106,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/41-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 19848
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/41.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 32476
+      }
+    ]
+  },
+  "assets/photography/alexandria/42.jpg": {
+    "originalSha256": "1a888277218ba3e2d89a0ce6f283f376b15f05fb3c3f4238498db84b3934c254",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 192916,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/42-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 57468
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/42.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 96638
+      }
+    ]
+  },
+  "assets/photography/alexandria/43.jpg": {
+    "originalSha256": "d6c3026e3f0867ab42c312f67d1ebb3ab8154b346aec71dd888e5b6fce7622c6",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 79696,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/43-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 17304
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/43.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 28284
+      }
+    ]
+  },
+  "assets/photography/alexandria/44.jpg": {
+    "originalSha256": "972d628cfed111f195c6b4d67f4a68dafa2cdec3f9f50b07fcc2057bb20d86d3",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 237263,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/44-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 69080
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/44.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 126392
+      }
+    ]
+  },
+  "assets/photography/alexandria/45.jpg": {
+    "originalSha256": "4c767b02da6816e047b350d4439e5d45c7290d9dc741afa2fa604bccb9ea71d6",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 119798,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/45-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 32146
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/45.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 51232
+      }
+    ]
+  },
+  "assets/photography/alexandria/46.jpg": {
+    "originalSha256": "3087ab127fa2c7a69b731afb4c00ec3a1fe99439a255f7ce660f5a52a3d535e9",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 250651,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/46-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 61542
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/46.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 145730
+      }
+    ]
+  },
+  "assets/photography/alexandria/47.jpg": {
+    "originalSha256": "517ace7bf14de8e5bd944bea1eea636ead27b6438e84c41ef977f48ea0a80458",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 183623,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/47-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 47550
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/47.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 93238
+      }
+    ]
+  },
+  "assets/photography/alexandria/48.jpg": {
+    "originalSha256": "f19c089153c5f5ad90e3a6a1f26675e51b53ba595452afb7e3b01fc26c85cad0",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 161857,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/48-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 50286
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/48.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 82360
+      }
+    ]
+  },
+  "assets/photography/alexandria/49.jpg": {
+    "originalSha256": "9ce8af4794eefb0fef4fcfa123889bb06d482ff2ae7bd2ecf909d2c9199bb2b5",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 101191,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/49-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 25036
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/49.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 42080
+      }
+    ]
+  },
+  "assets/photography/alexandria/50.jpg": {
+    "originalSha256": "f667d8b1cc9126ebb81923f56146b3927cf833885abfeee44e8bff3369fcd04c",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 235214,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/50-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 68696
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/50.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 126816
+      }
+    ]
+  },
+  "assets/photography/alexandria/51.jpg": {
+    "originalSha256": "fbd4959b092caa92f52bd5bba184b6ab5ba7b5ce20c496518e81c69f067173cd",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 141167,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/51-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 30344
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/51.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 61818
+      }
+    ]
+  },
+  "assets/photography/alexandria/52.jpg": {
+    "originalSha256": "43b163d2fbb1d3b9c68b8625eda681ebe73c9212f9813a9fca00d1ba70bf6870",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 287342,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/52-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 86546
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/52.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 171236
+      }
+    ]
+  },
+  "assets/photography/alexandria/53.jpg": {
+    "originalSha256": "9535c42d9857a8084e9926ef9f41380d4ee52e77aa4963254940aca49373afd2",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 96318,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/53-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 22306
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/53.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 39454
+      }
+    ]
+  },
+  "assets/photography/alexandria/54.jpg": {
+    "originalSha256": "5d89bfd9b37c9b7975eebd0e099774e9424b0d23ac05f2926ae733a52766777f",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 69024,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/54-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 13314
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/54.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 22512
+      }
+    ]
+  },
+  "assets/photography/alexandria/55.jpg": {
+    "originalSha256": "3bef13bb682f985ce7818fb6493013bbdd9a5aa4f7bf1e2c5e69cb11de3a6658",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 243572,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/55-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 55942
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/55.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 143098
+      }
+    ]
+  },
+  "assets/photography/alexandria/56.jpg": {
+    "originalSha256": "103b0c0e283103dc50fe65235669038f2a984f10800a2c7dc9c909ad8b4afc18",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 74236,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/56-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 16682
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/56.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 28278
+      }
+    ]
+  },
+  "assets/photography/alexandria/57.jpg": {
+    "originalSha256": "a78c8ca649cb7cd6bf85d20652cd2e67bf5d3c683ea0ddf92e5e80615bac792b",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 152380,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/57-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 35710
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/57.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 64102
+      }
+    ]
+  },
+  "assets/photography/alexandria/58.jpg": {
+    "originalSha256": "cb158399d00669764ec7fff944f0446782614a113e8b1379103e870cd02ddb09",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 83095,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/58-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 21210
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/58.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 34044
+      }
+    ]
+  },
+  "assets/photography/alexandria/59.jpg": {
+    "originalSha256": "da274589743cbf8e8a00c25323ed79dafcb96bd484a6c70783cfb72961de24e3",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 148867,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/alexandria/59-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 43272
+      },
+      {
+        "path": "assets/optimized/photography/alexandria/59.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 68630
+      }
+    ]
+  },
+  "assets/photography/between-stone-and-sea/01.jpg": {
+    "originalSha256": "983022a75d81bb6f31afa8490dc2ccb0913023769cfa076833e6ef9ed0a0066a",
+    "originalWidth": 1092,
+    "originalHeight": 720,
+    "originalBytes": 299811,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/01-480.webp",
+        "width": 480,
+        "height": 316,
+        "bytes": 32016
+      },
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/01.webp",
+        "width": 960,
+        "height": 633,
+        "bytes": 150020
+      }
+    ]
+  },
+  "assets/photography/between-stone-and-sea/02.jpg": {
+    "originalSha256": "5b23939cbac6d656680ee4b65389320cb571e3428632760c75809f9e380b8664",
+    "originalWidth": 1092,
+    "originalHeight": 720,
+    "originalBytes": 258177,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/02-480.webp",
+        "width": 480,
+        "height": 316,
+        "bytes": 22408
+      },
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/02.webp",
+        "width": 960,
+        "height": 633,
+        "bytes": 122868
+      }
+    ]
+  },
+  "assets/photography/between-stone-and-sea/03.jpg": {
+    "originalSha256": "aa3bd564e28bf18c2b6b0ca90163054fd4db7ad281a93c8c1375f50e43379f8c",
+    "originalWidth": 1092,
+    "originalHeight": 720,
+    "originalBytes": 140181,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/03-480.webp",
+        "width": 480,
+        "height": 316,
+        "bytes": 8954
+      },
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/03.webp",
+        "width": 960,
+        "height": 633,
+        "bytes": 41658
+      }
+    ]
+  },
+  "assets/photography/between-stone-and-sea/04.jpg": {
+    "originalSha256": "6d98a0bfb6171e17b70846284b21a9b74c47eb0074378de036522d3396662e83",
+    "originalWidth": 1092,
+    "originalHeight": 720,
+    "originalBytes": 287011,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/04-480.webp",
+        "width": 480,
+        "height": 316,
+        "bytes": 31560
+      },
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/04.webp",
+        "width": 960,
+        "height": 633,
+        "bytes": 149792
+      }
+    ]
+  },
+  "assets/photography/between-stone-and-sea/05.jpg": {
+    "originalSha256": "d046648f6d3b049cd6a2d1f142ac6f9377e6db8fada225b070525e247acf8964",
+    "originalWidth": 1092,
+    "originalHeight": 720,
+    "originalBytes": 349084,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/05-480.webp",
+        "width": 480,
+        "height": 316,
+        "bytes": 47534
+      },
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/05.webp",
+        "width": 960,
+        "height": 633,
+        "bytes": 188596
+      }
+    ]
+  },
+  "assets/photography/between-stone-and-sea/06.jpg": {
+    "originalSha256": "2d17a1b1b4e3d4c2b97fc69fe138fb1ea675817ea3460186d629d0b3e45c5616",
+    "originalWidth": 1092,
+    "originalHeight": 720,
+    "originalBytes": 180146,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/06-480.webp",
+        "width": 480,
+        "height": 316,
+        "bytes": 26366
+      },
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/06.webp",
+        "width": 960,
+        "height": 633,
+        "bytes": 75656
+      }
+    ]
+  },
+  "assets/photography/between-stone-and-sea/07.jpg": {
+    "originalSha256": "23846874eb14410b34b43ec2dae043dbc6ae946662d407c954a0c71f4efcb682",
+    "originalWidth": 1092,
+    "originalHeight": 720,
+    "originalBytes": 268611,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/07-480.webp",
+        "width": 480,
+        "height": 316,
+        "bytes": 27262
+      },
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/07.webp",
+        "width": 960,
+        "height": 633,
+        "bytes": 124470
+      }
+    ]
+  },
+  "assets/photography/between-stone-and-sea/08.jpg": {
+    "originalSha256": "481f2af093b06a32c8fc861f585bceb5e5edd5bbe4ec22ed24cd973efb9dcc27",
+    "originalWidth": 1092,
+    "originalHeight": 720,
+    "originalBytes": 283431,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/08-480.webp",
+        "width": 480,
+        "height": 316,
+        "bytes": 29698
+      },
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/08.webp",
+        "width": 960,
+        "height": 633,
+        "bytes": 136734
+      }
+    ]
+  },
+  "assets/photography/between-stone-and-sea/09.jpg": {
+    "originalSha256": "db1489659cf9372430b49e7deb047a77c4a047ec1385b868231270271f2426e2",
+    "originalWidth": 1092,
+    "originalHeight": 720,
+    "originalBytes": 329044,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/09-480.webp",
+        "width": 480,
+        "height": 316,
+        "bytes": 46014
+      },
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/09.webp",
+        "width": 960,
+        "height": 633,
+        "bytes": 172404
+      }
+    ]
+  },
+  "assets/photography/between-stone-and-sea/10.jpg": {
+    "originalSha256": "7fcd0d17f5946cd3a5941aa696fb2626a315e83d67da6051a4675a2175a9c7ca",
+    "originalWidth": 1092,
+    "originalHeight": 720,
+    "originalBytes": 285205,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/10-480.webp",
+        "width": 480,
+        "height": 316,
+        "bytes": 31328
+      },
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/10.webp",
+        "width": 960,
+        "height": 633,
+        "bytes": 138862
+      }
+    ]
+  },
+  "assets/photography/between-stone-and-sea/11.jpg": {
+    "originalSha256": "f937bb823642ae9d4a811dcacae54e36deb9f11944221e87f9977d03a2b0863b",
+    "originalWidth": 1092,
+    "originalHeight": 720,
+    "originalBytes": 334424,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/11-480.webp",
+        "width": 480,
+        "height": 316,
+        "bytes": 43138
+      },
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/11.webp",
+        "width": 960,
+        "height": 633,
+        "bytes": 178292
+      }
+    ]
+  },
+  "assets/photography/between-stone-and-sea/12.jpg": {
+    "originalSha256": "158803f2777c305b325fad6daa74ea4041be97a236c2464251645871c9be1bb2",
+    "originalWidth": 1092,
+    "originalHeight": 720,
+    "originalBytes": 203670,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/12-480.webp",
+        "width": 480,
+        "height": 316,
+        "bytes": 24202
+      },
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/12.webp",
+        "width": 960,
+        "height": 633,
+        "bytes": 84314
+      }
+    ]
+  },
+  "assets/photography/between-stone-and-sea/13.jpg": {
+    "originalSha256": "dfc822aad074a6f7e5d1197c82ca4e369702e324102400e34bea8827bc5d4402",
+    "originalWidth": 1092,
+    "originalHeight": 720,
+    "originalBytes": 255243,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/13-480.webp",
+        "width": 480,
+        "height": 316,
+        "bytes": 21298
+      },
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/13.webp",
+        "width": 960,
+        "height": 633,
+        "bytes": 116182
+      }
+    ]
+  },
+  "assets/photography/between-stone-and-sea/14.jpg": {
+    "originalSha256": "1076f753e9f6d722af68dd9b0271eedcd2b15c6e8c391c583ae4657652b3ba9b",
+    "originalWidth": 1092,
+    "originalHeight": 720,
+    "originalBytes": 323562,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/14-480.webp",
+        "width": 480,
+        "height": 316,
+        "bytes": 39448
+      },
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/14.webp",
+        "width": 960,
+        "height": 633,
+        "bytes": 168048
+      }
+    ]
+  },
+  "assets/photography/between-stone-and-sea/15.jpg": {
+    "originalSha256": "b094afb300f555b90c43ab8af9f119ec8d2808434041194c2d71cb29b07ead3a",
+    "originalWidth": 1092,
+    "originalHeight": 720,
+    "originalBytes": 214194,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/15-480.webp",
+        "width": 480,
+        "height": 316,
+        "bytes": 27988
+      },
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/15.webp",
+        "width": 960,
+        "height": 633,
+        "bytes": 93448
+      }
+    ]
+  },
+  "assets/photography/between-stone-and-sea/16.jpg": {
+    "originalSha256": "c83542ee970e2bbb40c465985dfafd02d05e99958b8c357db0a7105955bf7123",
+    "originalWidth": 1092,
+    "originalHeight": 720,
+    "originalBytes": 214124,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/16-480.webp",
+        "width": 480,
+        "height": 316,
+        "bytes": 35140
+      },
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/16.webp",
+        "width": 960,
+        "height": 633,
+        "bytes": 95300
+      }
+    ]
+  },
+  "assets/photography/between-stone-and-sea/17.jpg": {
+    "originalSha256": "19abb068c94d8413827f5e9f1894a169a6a8a4f9e1877242a9af5405eedcb0e5",
+    "originalWidth": 1092,
+    "originalHeight": 720,
+    "originalBytes": 395157,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/17-480.webp",
+        "width": 480,
+        "height": 316,
+        "bytes": 55258
+      },
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/17.webp",
+        "width": 960,
+        "height": 633,
+        "bytes": 219398
+      }
+    ]
+  },
+  "assets/photography/between-stone-and-sea/18.jpg": {
+    "originalSha256": "2d9a67199be1ce27c89da2f1c52b8cc1a90c8c19fedfc147adf884ca157d96fe",
+    "originalWidth": 1092,
+    "originalHeight": 720,
+    "originalBytes": 215797,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/18-480.webp",
+        "width": 480,
+        "height": 316,
+        "bytes": 18132
+      },
+      {
+        "path": "assets/optimized/photography/between-stone-and-sea/18.webp",
+        "width": 960,
+        "height": 633,
+        "bytes": 85048
+      }
+    ]
+  },
+  "assets/photography/italy/01.jpg": {
+    "originalSha256": "6fe938a2fe70a64310dfedac98fbf3eb92b65b22bb78e8987541a55096a21bd6",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 143602,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/01-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 28246
+      },
+      {
+        "path": "assets/optimized/photography/italy/01.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 45770
+      }
+    ]
+  },
+  "assets/photography/italy/02.jpg": {
+    "originalSha256": "f3185495dd3929485788b075010006349276f95ce2b498df3b2083af47fb8d90",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 234351,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/02-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 65254
+      },
+      {
+        "path": "assets/optimized/photography/italy/02.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 106946
+      }
+    ]
+  },
+  "assets/photography/italy/03.jpg": {
+    "originalSha256": "4c12a0014c6de6c62b2314888123eea46642c7a708cd72236bc469f29633ca72",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 228687,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/03-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 59284
+      },
+      {
+        "path": "assets/optimized/photography/italy/03.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 94640
+      }
+    ]
+  },
+  "assets/photography/italy/04.jpg": {
+    "originalSha256": "7e5095bfa438838ecff9a2ad6882f8ca0b3debac4d798e70751545a5edc7d6d0",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 161846,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/04-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 37054
+      },
+      {
+        "path": "assets/optimized/photography/italy/04.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 61074
+      }
+    ]
+  },
+  "assets/photography/italy/05.jpg": {
+    "originalSha256": "4215d9044dd13ff325f7d2c04c3bd45b9e1b23e2499b70f4d320cd7e3c8f1c38",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 131362,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/05-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 27088
+      },
+      {
+        "path": "assets/optimized/photography/italy/05.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 43032
+      }
+    ]
+  },
+  "assets/photography/italy/06.jpg": {
+    "originalSha256": "20dc21241ae110963b4e22d6334ad1413b00a620064b1439745b803f23a56445",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 193099,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/06-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 46840
+      },
+      {
+        "path": "assets/optimized/photography/italy/06.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 77568
+      }
+    ]
+  },
+  "assets/photography/italy/07.jpg": {
+    "originalSha256": "e5fa84e6c51a4a4f78b2e59ea751c3a1837fe5bff09b55cc23ff35d06b119414",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 250480,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/07-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 62468
+      },
+      {
+        "path": "assets/optimized/photography/italy/07.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 121522
+      }
+    ]
+  },
+  "assets/photography/italy/08.jpg": {
+    "originalSha256": "dc441dcff0c5bb3d3ceb756d8f40ac8b941f26e6b6f65c58f182fc808a504c88",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 279567,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/08-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 77960
+      },
+      {
+        "path": "assets/optimized/photography/italy/08.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 134358
+      }
+    ]
+  },
+  "assets/photography/italy/09.jpg": {
+    "originalSha256": "b06b9039e5f55e096ba53c75782ca00dd3a37c29ef2d61f6b8b297090d14350a",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 287337,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/09-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 83366
+      },
+      {
+        "path": "assets/optimized/photography/italy/09.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 135332
+      }
+    ]
+  },
+  "assets/photography/italy/10.jpg": {
+    "originalSha256": "157cdaee656bed6c500143183cbc98e4ff135d65eda0fdacbfeb3515aef13c95",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 178357,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/10-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 44904
+      },
+      {
+        "path": "assets/optimized/photography/italy/10.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 69494
+      }
+    ]
+  },
+  "assets/photography/italy/11.jpg": {
+    "originalSha256": "cc9a720e125ad6991a10abf571201045a878efdd70610a82163d5b00025b0564",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 115282,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/11-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 22344
+      },
+      {
+        "path": "assets/optimized/photography/italy/11.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 38308
+      }
+    ]
+  },
+  "assets/photography/italy/12.jpg": {
+    "originalSha256": "32d6a2805ee7d21a97109ba42beb09f3271e95537a4c4945f2f0d3ad61118911",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 244063,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/12-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 63556
+      },
+      {
+        "path": "assets/optimized/photography/italy/12.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 107014
+      }
+    ]
+  },
+  "assets/photography/italy/13.jpg": {
+    "originalSha256": "0366a3fd2d33d91b4a2106c507484b20384d3b89981f7ed24a2e6c321551b224",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 247341,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/13-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 64816
+      },
+      {
+        "path": "assets/optimized/photography/italy/13.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 110870
+      }
+    ]
+  },
+  "assets/photography/italy/14.jpg": {
+    "originalSha256": "620d8726522d58da5e7bb82f2a3120502ad44a1a93d780f1fa195d08ffaccc19",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 204162,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/14-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 53858
+      },
+      {
+        "path": "assets/optimized/photography/italy/14.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 84402
+      }
+    ]
+  },
+  "assets/photography/italy/15.jpg": {
+    "originalSha256": "a0492b2f10a948a4769de1e7a2ba653ba556522fcc8208366e54702942f03a6e",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 241453,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/15-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 59304
+      },
+      {
+        "path": "assets/optimized/photography/italy/15.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 105490
+      }
+    ]
+  },
+  "assets/photography/italy/16.jpg": {
+    "originalSha256": "c8d413f1f17293b2e1e9a86330cef83179527064de0727cb976c6895ba2d14bf",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 225167,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/16-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 57778
+      },
+      {
+        "path": "assets/optimized/photography/italy/16.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 95890
+      }
+    ]
+  },
+  "assets/photography/italy/17.jpg": {
+    "originalSha256": "918ea928ae04065bec086803da6c50cc09b07d3b3978fd9c2f70b66aceaebcab",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 165947,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/17-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 38450
+      },
+      {
+        "path": "assets/optimized/photography/italy/17.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 64790
+      }
+    ]
+  },
+  "assets/photography/italy/18.jpg": {
+    "originalSha256": "f05f9571955d377e56a342eb163f0e20ca421ce7a859e9f6cee8a997e4c12f15",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 407570,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/18-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 117850
+      },
+      {
+        "path": "assets/optimized/photography/italy/18.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 225774
+      }
+    ]
+  },
+  "assets/photography/italy/19.jpg": {
+    "originalSha256": "919d4ccceee60a661c3fb981bfd6e0444e560bbcdf8b1e06effb7d6d25f3fd38",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 139869,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/19-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 29340
+      },
+      {
+        "path": "assets/optimized/photography/italy/19.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 47298
+      }
+    ]
+  },
+  "assets/photography/italy/20.jpg": {
+    "originalSha256": "4062646bf28c520a6b7a55b4f6aee20967b1b8cc388168228665e4ccee4adaa4",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 146901,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/20-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 28862
+      },
+      {
+        "path": "assets/optimized/photography/italy/20.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 48442
+      }
+    ]
+  },
+  "assets/photography/italy/21.jpg": {
+    "originalSha256": "0b2370b54ea0edec7f872fa1cf255c390408c5eaf00eff047d2fd26dec17f183",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 182494,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/21-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 45290
+      },
+      {
+        "path": "assets/optimized/photography/italy/21.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 77672
+      }
+    ]
+  },
+  "assets/photography/italy/22.jpg": {
+    "originalSha256": "d73bd91b5e3118327d84db458d4005cfa157e672e08ce160a8059edbd5f91ca3",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 180759,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/22-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 46418
+      },
+      {
+        "path": "assets/optimized/photography/italy/22.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 74460
+      }
+    ]
+  },
+  "assets/photography/italy/23.jpg": {
+    "originalSha256": "9af106fcd08664c62435681209db8bae2018bdcbd833e2e63d567b89e8fd1392",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 330896,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/23-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 96668
+      },
+      {
+        "path": "assets/optimized/photography/italy/23.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 166942
+      }
+    ]
+  },
+  "assets/photography/italy/24.jpg": {
+    "originalSha256": "2ed6d39c70b156d592893fb64f9b51554a8c1120a7b78900a5dfdf6b4e773722",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 134522,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/24-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 31688
+      },
+      {
+        "path": "assets/optimized/photography/italy/24.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 58418
+      }
+    ]
+  },
+  "assets/photography/italy/25.jpg": {
+    "originalSha256": "cda4cba0b719d3c4e56dde7bd47c60cf452fd9c26a91e74d6bbd6e06d8032a9c",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 224340,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/25-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 67354
+      },
+      {
+        "path": "assets/optimized/photography/italy/25.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 125296
+      }
+    ]
+  },
+  "assets/photography/italy/26.jpg": {
+    "originalSha256": "c23b5b493b87902436d171084756a61cedf98e612bd126dd5491ba8eea4ff52e",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 141187,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/26-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 37650
+      },
+      {
+        "path": "assets/optimized/photography/italy/26.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 65108
+      }
+    ]
+  },
+  "assets/photography/italy/27.jpg": {
+    "originalSha256": "fc59475c9a38b6ecda227773cc20a5675bd33949f083e3f2352958248dec5659",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 157125,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/27-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 41830
+      },
+      {
+        "path": "assets/optimized/photography/italy/27.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 72534
+      }
+    ]
+  },
+  "assets/photography/italy/28.jpg": {
+    "originalSha256": "023b814610d3cc233fd031830cb905040300640b2c108c26701fd496b70d6fe2",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 83674,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/28-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 12662
+      },
+      {
+        "path": "assets/optimized/photography/italy/28.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 25738
+      }
+    ]
+  },
+  "assets/photography/italy/29.jpg": {
+    "originalSha256": "e5a06acd5b29e654a4c6f9e9e3a1c3ce1a7123bd2806ff7cc1e8fcc70b2e5485",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 184989,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/29-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 52956
+      },
+      {
+        "path": "assets/optimized/photography/italy/29.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 90300
+      }
+    ]
+  },
+  "assets/photography/italy/30.jpg": {
+    "originalSha256": "cdc4c998462f8a2aa6ec848470c2f6f38009ba3f9216e8fea82f32abd1a47d3e",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 132369,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/30-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 31860
+      },
+      {
+        "path": "assets/optimized/photography/italy/30.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 53376
+      }
+    ]
+  },
+  "assets/photography/italy/31.jpg": {
+    "originalSha256": "636a2d61b35a70987ab5b9d6f00d48fcf32dc7d51819f80dcde0ce792ab6e586",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 123425,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/31-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 33266
+      },
+      {
+        "path": "assets/optimized/photography/italy/31.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 55348
+      }
+    ]
+  },
+  "assets/photography/italy/32.jpg": {
+    "originalSha256": "faddbfa1b5f74c99bb834e2ebaf817e10b9e7c49ec7b1bd95083a19bb17982f3",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 306329,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/32-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 100570
+      },
+      {
+        "path": "assets/optimized/photography/italy/32.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 175740
+      }
+    ]
+  },
+  "assets/photography/italy/33.jpg": {
+    "originalSha256": "eadb69e9a55331ef7d747716d9939e44ad6c9bb81c97dc64cbb826418e80bb61",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 326044,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/33-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 110318
+      },
+      {
+        "path": "assets/optimized/photography/italy/33.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 182696
+      }
+    ]
+  },
+  "assets/photography/italy/34.jpg": {
+    "originalSha256": "29531ff5f1f3935b9ee5c372720ea24c3908375111f3c7fd87b40f95544b05e3",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 250843,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/34-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 79064
+      },
+      {
+        "path": "assets/optimized/photography/italy/34.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 144128
+      }
+    ]
+  },
+  "assets/photography/italy/35.jpg": {
+    "originalSha256": "908f446421c9634e80d999706614a25d13df9dc81e1478d5322b15ed6973f806",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 93516,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/35-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 23818
+      },
+      {
+        "path": "assets/optimized/photography/italy/35.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 38560
+      }
+    ]
+  },
+  "assets/photography/italy/36.jpg": {
+    "originalSha256": "fc796089bdf20a10407d9579118bd4f8c69457eca9ae02c8a073020b58331eb4",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 196228,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/36-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 59794
+      },
+      {
+        "path": "assets/optimized/photography/italy/36.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 107658
+      }
+    ]
+  },
+  "assets/photography/italy/37.jpg": {
+    "originalSha256": "5e023c06678c14d5e99c7a748d443f4f3d2f1d6b5f2bc89dae57ed51b163ce31",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 180263,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/37-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 54434
+      },
+      {
+        "path": "assets/optimized/photography/italy/37.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 101062
+      }
+    ]
+  },
+  "assets/photography/italy/38.jpg": {
+    "originalSha256": "cdb0dd3fba70c6d147d986e4a3e6ef3bbe248e927937c1f3903262e2775c3fce",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 187373,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/italy/38-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 56132
+      },
+      {
+        "path": "assets/optimized/photography/italy/38.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 90864
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/01.jpg": {
+    "originalSha256": "a846518b3532973992fd8b9ac3a58a6950941c50d0e1741caba2c806fd752a5e",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 259415,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/01-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 67534
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/01.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 148268
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/02.jpg": {
+    "originalSha256": "4fbcc5fcfb876dab41fcddb579b9203d57aa5b87f0eca88285463fa00a40fb00",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 290893,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/02-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 85392
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/02.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 179302
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/03.jpg": {
+    "originalSha256": "d8b4be0718ed1015345d3b88fbc1481c8a65342e6be5606cd00db694fbafd3de",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 242307,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/03-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 64566
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/03.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 126364
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/04.jpg": {
+    "originalSha256": "2692bccc255a0b57d45ca80acb0aa3145701202539f32ce930ac2e99f70f5b24",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 254873,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/04-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 81564
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/04.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 152260
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/05.jpg": {
+    "originalSha256": "27e01c14b9efb1e30463ea8df4d48a73d45435192bebd6dc7b84e28ae2a95b4e",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 268690,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/05-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 89712
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/05.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 150748
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/06.jpg": {
+    "originalSha256": "1e929cd888b4b240ccdd365ae194268965a958f20d5a092ee33fe1e4692be025",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 209483,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/06-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 63594
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/06.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 102598
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/07.jpg": {
+    "originalSha256": "7506d54bc32fa76a73a446c5e03727e64877bb787acf56152a5c1ab6abad8ab7",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 217180,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/07-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 52422
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/07.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 106292
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/08.jpg": {
+    "originalSha256": "2543014c59e3958ed615d5a5fcaef798c082e785a90816cb4a426cfb6d28f0fd",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 226895,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/08-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 65866
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/08.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 122484
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/09.jpg": {
+    "originalSha256": "7d11d4ac168aa44a4cfcf22a4163d961eae70f37707c4bee62030ef2bc1ac08a",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 340258,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/09-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 93216
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/09.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 223050
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/10.jpg": {
+    "originalSha256": "a1f808375801e3d9365ff52d5099619f88ff67d586f87d380cde748eef46c8f5",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 315083,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/10-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 100554
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/10.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 205760
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/11.jpg": {
+    "originalSha256": "5a76c0bac80845cca091624748f9ba9f786c411eab273b053babaa1d6f9afb78",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 129580,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/11-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 33854
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/11.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 59614
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/12.jpg": {
+    "originalSha256": "930512ffc1e3e4ea5a44898c5598f5060502efb831dc3b3131a775e053ac3cf0",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 148567,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/12-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 40476
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/12.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 68752
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/13.jpg": {
+    "originalSha256": "0658f6b62974cee7f67566c0014314a6b9a0413f9d16d8bc858d0734ba0cd128",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 160074,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/13-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 47900
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/13.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 75226
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/14.jpg": {
+    "originalSha256": "35b49da320855ac2b55800546933ffe982076a65ff334b8cb66b3080f7372d89",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 154718,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/14-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 14854
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/14.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 59912
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/15.jpg": {
+    "originalSha256": "d47f28784ff24ac8c352ebc0e708d214f6c5ee8996e3125de32d12632607985b",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 124753,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/15-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 23628
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/15.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 46818
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/16.jpg": {
+    "originalSha256": "9f90c810fd465c88f3491cd9a5ea8e55dd0cbe1d0fdead527319b93fb516bf53",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 139995,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/16-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 36930
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/16.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 63620
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/17.jpg": {
+    "originalSha256": "95e9a0beca58af54f918a4a3fabaffb29de7c6ada82be4f19b63e65bd2aca51a",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 155754,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/17-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 45876
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/17.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 72642
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/18.jpg": {
+    "originalSha256": "57e1cf8f0e29efe1524f00ca1cf714ac7c44e33af0b48e000625458ea988c77f",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 192647,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/18-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 54938
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/18.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 93258
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/19.jpg": {
+    "originalSha256": "8b10970dd8866b887f055372a20e018f4dd063395c875570deeebbd030defe28",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 223185,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/19-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 74508
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/19.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 120926
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/20.jpg": {
+    "originalSha256": "fe540fcd142b5e5b233146823336e7ce9604e2e4d716a3c35e635117b531b989",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 159817,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/20-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 31918
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/20.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 68546
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/21.jpg": {
+    "originalSha256": "820364dbcc7af93404bdb765c8b9a144a0caeb1e3345b587d07b31592b2cde30",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 169927,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/21-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 36668
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/21.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 89914
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/22.jpg": {
+    "originalSha256": "a28dda19daa55ee1adf0585b8f0dfd8d9f534ae7cc1e81fd9a005b8a07008d10",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 264836,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/22-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 77876
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/22.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 157632
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/23.jpg": {
+    "originalSha256": "22bdd9c8afd705c261cf91b5db4a86ada64c294ac873ebff5a4d02914d11bf26",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 136993,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/23-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 38378
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/23.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 62170
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/24.jpg": {
+    "originalSha256": "8997c23d7efe2772c2addc6e88782d52754212e382e01195d6c1d6d757298ee9",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 186710,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/24-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 58552
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/24.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 96574
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/25.jpg": {
+    "originalSha256": "e7c5e25065b11e16c56a56ae6e8f9cb5e8596e10ebd38feadd7712073fc5953f",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 92178,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/25-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 20700
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/25.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 34182
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/26.jpg": {
+    "originalSha256": "c94e680f27e28203ce11d86ef6972af8a93a0bf02ad986f6cab006bef3ba612a",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 226931,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/26-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 72542
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/26.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 128326
+      }
+    ]
+  },
+  "assets/photography/west-el-balad/27.jpg": {
+    "originalSha256": "84c8deb72849e41cba624f0ca636aa18d223c57973494a316240cb562a02d4b3",
+    "originalWidth": 720,
+    "originalHeight": 1280,
+    "originalBytes": 134018,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/west-el-balad/27-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 37286
+      },
+      {
+        "path": "assets/optimized/photography/west-el-balad/27.webp",
+        "width": 720,
+        "height": 1280,
+        "bytes": 61182
+      }
+    ]
+  },
+  "assets/photography/zamalek/01.jpg": {
+    "originalSha256": "3d2b1a71cf6c8f7a7b7835472607e4450cd5ddb23a91ced162bb22042261f06e",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 315227,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/01-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 48664
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/01.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 145810
+      }
+    ]
+  },
+  "assets/photography/zamalek/02.jpg": {
+    "originalSha256": "6aa82c3396ec5383d0f8ec29ce927efc47ba0f745f5f4e5d4a6ec78b5fb75db9",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 77364,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/02-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 8496
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/02.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 20948
+      }
+    ]
+  },
+  "assets/photography/zamalek/03.jpg": {
+    "originalSha256": "ccc307e6ec8e4f38e7b0d5c1b15246e5bb3fd251fa0959daffe078af18ba90f1",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 128487,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/03-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 16504
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/03.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 43234
+      }
+    ]
+  },
+  "assets/photography/zamalek/04.jpg": {
+    "originalSha256": "609719c754a32e3eb2f76ce464d44e85d3c77a450b06b6a0f222a494b06bb824",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 224665,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/04-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 36548
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/04.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 94992
+      }
+    ]
+  },
+  "assets/photography/zamalek/05.jpg": {
+    "originalSha256": "8727153b56458c55553ac719752f4a65595f565f7d8a72cbe3fc326ba2755953",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 225362,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/05-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 38026
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/05.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 92278
+      }
+    ]
+  },
+  "assets/photography/zamalek/06.jpg": {
+    "originalSha256": "9ab53d326754304f2b279103df56bc8d0603a4d0b0fed0b6aee11c669afb561c",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 266595,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/06-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 46898
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/06.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 120768
+      }
+    ]
+  },
+  "assets/photography/zamalek/07.jpg": {
+    "originalSha256": "4940d840acb1b756cfd75a0ce05bef3c0d71d38a7f561a621aeeab6bd4b3024d",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 188063,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/07-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 33616
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/07.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 75570
+      }
+    ]
+  },
+  "assets/photography/zamalek/08.jpg": {
+    "originalSha256": "6866b4a76a047cde77e1fd3ba7c596f2a4598fda9c9dab3b462bdce306350e17",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 315644,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/08-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 49900
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/08.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 144104
+      }
+    ]
+  },
+  "assets/photography/zamalek/09.jpg": {
+    "originalSha256": "a95d6e06d285fe7c692d54d8a2a88b384c1b31aabb7b4f57214b50128fbb78aa",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 85134,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/09-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 11342
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/09.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 25494
+      }
+    ]
+  },
+  "assets/photography/zamalek/10.jpg": {
+    "originalSha256": "e3dbc93e314d6e19ba4d135cb259e1ae88c42236a7ad70b9a1c223c3c77eb6d6",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 184612,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/10-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 27866
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/10.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 75336
+      }
+    ]
+  },
+  "assets/photography/zamalek/11.jpg": {
+    "originalSha256": "848c57aa132237a78990c75c90bb3b2fed4f1b3698f822819a80650650fea24a",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 188325,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/11-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 28652
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/11.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 77258
+      }
+    ]
+  },
+  "assets/photography/zamalek/12.jpg": {
+    "originalSha256": "e999fced8af1aa7891e454018555a6cbc9f5fa21a5f0e30d74e081ac4d1923be",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 119431,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/12-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 15318
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/12.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 40704
+      }
+    ]
+  },
+  "assets/photography/zamalek/13.jpg": {
+    "originalSha256": "192abce645f2ca98521c3356b1d2139f375def449fff4fd8d6b878ac235d2ff8",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 298299,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/13-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 50830
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/13.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 146000
+      }
+    ]
+  },
+  "assets/photography/zamalek/14.jpg": {
+    "originalSha256": "313bbb038039fbfdc3b8848caad7d052716e90d30dca56ac6bc2368fef194ea6",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 177557,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/14-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 25246
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/14.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 65484
+      }
+    ]
+  },
+  "assets/photography/zamalek/15.jpg": {
+    "originalSha256": "b29574413056e53f370ad5230ca441d8970b930dcf868ef58038604e0edb5569",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 116966,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/15-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 16802
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/15.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 41062
+      }
+    ]
+  },
+  "assets/photography/zamalek/16.jpg": {
+    "originalSha256": "3b177d0f27ee9b6293896660587a8477a6f2c3aa3041810f09824ec107bad74b",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 98957,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/16-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 13084
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/16.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 28908
+      }
+    ]
+  },
+  "assets/photography/zamalek/17.jpg": {
+    "originalSha256": "ecca846122e70019064566ea14a76ad4d599b7f2ba60a8886ba241918ad0a37a",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 259207,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/17-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 40514
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/17.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 111536
+      }
+    ]
+  },
+  "assets/photography/zamalek/18.jpg": {
+    "originalSha256": "d416e695989f3c06f51d394bb8b2f3548bd87ec3c1c386dca057ff581dddf850",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 246554,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/18-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 40752
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/18.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 106430
+      }
+    ]
+  },
+  "assets/photography/zamalek/19.jpg": {
+    "originalSha256": "7db17a94846bba6051bdf470653b9cbe3eeaaa5f5b62fc58bcb3acf14a552fc0",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 165309,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/19-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 23846
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/19.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 66048
+      }
+    ]
+  },
+  "assets/photography/zamalek/20.jpg": {
+    "originalSha256": "a6360579c078be0922f567771c01356ec17ba0a80f1a402bed8cf8dadc5b237a",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 238843,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/20-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 37228
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/20.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 97402
+      }
+    ]
+  },
+  "assets/photography/zamalek/21.jpg": {
+    "originalSha256": "9492ec5725a0535c51426560f5c72694f43b57c4a582edacf6b1ee7701e47eb6",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 248938,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/21-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 38640
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/21.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 104528
+      }
+    ]
+  },
+  "assets/photography/zamalek/22.jpg": {
+    "originalSha256": "9862fa37a15b4703cdfff912d140696ed28e7568937bdf095bfb8e98a0224860",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 185648,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/22-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 26886
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/22.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 74574
+      }
+    ]
+  },
+  "assets/photography/zamalek/23.jpg": {
+    "originalSha256": "e978cda5428adb0550d49c0cd4bd2c4663aca7d0dbe1dd32febdd7ac42b06675",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 288267,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/23-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 44806
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/23.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 123046
+      }
+    ]
+  },
+  "assets/photography/zamalek/24.jpg": {
+    "originalSha256": "5014768d388695fba1ffd5078bc9ccd750d89ac4c9b338d11b2243dee850782d",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 302455,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/24-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 48566
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/24.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 134808
+      }
+    ]
+  },
+  "assets/photography/zamalek/25.jpg": {
+    "originalSha256": "d0163da1226018e34e0e134aa5a6867355dc6250648386492e3e82a691d9cc97",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 281359,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/25-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 45412
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/25.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 126896
+      }
+    ]
+  },
+  "assets/photography/zamalek/26.jpg": {
+    "originalSha256": "1c851966a218ad0a1eaf19dbc929b524483c7801a5e6b0c980ae8b0281e6aeb9",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 296709,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/26-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 38098
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/26.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 123408
+      }
+    ]
+  },
+  "assets/photography/zamalek/27.jpg": {
+    "originalSha256": "5a936afc95340a9ca4f0fc283055cb3db5330a87569a253bac8462000e40d042",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 165377,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/27-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 20902
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/27.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 62226
+      }
+    ]
+  },
+  "assets/photography/zamalek/28.jpg": {
+    "originalSha256": "988e1e10a2e57361463ac9e864516c955516c4ffc8182d247914ca23c62a0935",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 232151,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/28-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 38268
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/28.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 99264
+      }
+    ]
+  },
+  "assets/photography/zamalek/29.jpg": {
+    "originalSha256": "2433ee70f4e87713fac5998ae9bdd9e8c672831441b60c06cde2c2ecfb69a4bf",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 263378,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/29-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 39820
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/29.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 116574
+      }
+    ]
+  },
+  "assets/photography/zamalek/30.jpg": {
+    "originalSha256": "73bfd0e37bafa63eeb7d7253097c427b7252585a67df5a433e96d3100ab3fdff",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 199910,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/30-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 31214
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/30.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 80214
+      }
+    ]
+  },
+  "assets/photography/zamalek/31.jpg": {
+    "originalSha256": "85c6255ce60b151adf41cd8fe9b5392e42714705fd91501df0b045bb318d9770",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 341192,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/31-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 53668
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/31.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 163146
+      }
+    ]
+  },
+  "assets/photography/zamalek/32.jpg": {
+    "originalSha256": "7608ac8825c100699527a26cb444a682114b9ee447a27a8482ed766445707d86",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 174539,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/32-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 25224
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/32.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 64256
+      }
+    ]
+  },
+  "assets/photography/zamalek/33.jpg": {
+    "originalSha256": "3044c1f0ca449f8fcfc7b752781bbd8e0800031e94091ee341b9966eec466a54",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 220575,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/33-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 39416
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/33.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 89444
+      }
+    ]
+  },
+  "assets/photography/zamalek/34.jpg": {
+    "originalSha256": "23ca951e2a3f3fb7549a0ce62a8b64da226725d681dc37b3a2280c9c113cd951",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 252872,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/34-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 37806
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/34.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 107846
+      }
+    ]
+  },
+  "assets/photography/zamalek/35.jpg": {
+    "originalSha256": "55bb03d22487f38c88683d8d613e8fe34ffd1fa086b607c0ed698d95caa0d5ab",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 203112,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/35-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 33274
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/35.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 80008
+      }
+    ]
+  },
+  "assets/photography/zamalek/36.jpg": {
+    "originalSha256": "34785c763856043a006d2ee61ed0e4df241eaa52b9bc54e1c3a13b3e30940646",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 226625,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/36-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 36268
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/36.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 94572
+      }
+    ]
+  },
+  "assets/photography/zamalek/37.jpg": {
+    "originalSha256": "b915cb13a15bde841934e4c1e0759fb695f322ac23fd82aaa393860c563c8bda",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 209953,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/37-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 31500
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/37.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 86340
+      }
+    ]
+  },
+  "assets/photography/zamalek/38.jpg": {
+    "originalSha256": "85f7c106ed9eec4dfb8b8353d7f4df0c6f18f479de51c16ce8369010dbac2047",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 256864,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/38-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 46252
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/38.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 112936
+      }
+    ]
+  },
+  "assets/photography/zamalek/39.jpg": {
+    "originalSha256": "fe6a821acc1f2b81475fd204aa133623a2bc2f03474fd140b69fb65a2af83d07",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 284964,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/39-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 46922
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/39.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 129074
+      }
+    ]
+  },
+  "assets/photography/zamalek/40.jpg": {
+    "originalSha256": "5c31e6582e455303bc6f54654ff249a88972f5c1315685e81195b4dab48dc99e",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 171589,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/40-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 24950
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/40.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 68838
+      }
+    ]
+  },
+  "assets/photography/zamalek/41.jpg": {
+    "originalSha256": "07c5d50923bc7e8974b8190eb36de43e1274441071cc39685126458a2d345670",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 204944,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/41-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 27856
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/41.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 81938
+      }
+    ]
+  },
+  "assets/photography/zamalek/42.jpg": {
+    "originalSha256": "4c85db9d6912eab162574cf2d38a24df7bb4e9f1c4dc68c83fab08b8135299f5",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 208829,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/42-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 33566
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/42.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 83898
+      }
+    ]
+  },
+  "assets/photography/zamalek/43.jpg": {
+    "originalSha256": "5f4049736464f73d80516743f94538f51b941df783116a4695c01d4eadfade91",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 176525,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/43-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 30324
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/43.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 67074
+      }
+    ]
+  },
+  "assets/photography/zamalek/44.jpg": {
+    "originalSha256": "3a6920d23d070f80c6a73b136bc25b7ccbbb3727b4acc463380e15e06fcd0993",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 262572,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/44-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 43270
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/44.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 117794
+      }
+    ]
+  },
+  "assets/photography/zamalek/45.jpg": {
+    "originalSha256": "88376790474686129b42b33b73551da0a7e4107f7d59ff9753a21ef3694eec65",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 252908,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/45-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 39972
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/45.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 114170
+      }
+    ]
+  },
+  "assets/photography/zamalek/46.jpg": {
+    "originalSha256": "ba9c7c56ce6e2c89a1ff3a9270135bedecec0bce1030188105593fb4c91b2473",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 237087,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/46-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 38588
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/46.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 98492
+      }
+    ]
+  },
+  "assets/photography/zamalek/47.jpg": {
+    "originalSha256": "fadf74fd8c30cad40679db44fdba59a9c4df057c223013f91dda763ab356a8e0",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 139327,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/47-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 20998
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/47.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 46950
+      }
+    ]
+  },
+  "assets/photography/zamalek/48.jpg": {
+    "originalSha256": "6d8a23f412e0346c27e361429644e10e911c92a7a255001d82b633e293adf59a",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 241281,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/48-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 39688
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/48.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 100500
+      }
+    ]
+  },
+  "assets/photography/zamalek/49.jpg": {
+    "originalSha256": "31775fbc951aae29515b4b4e528d883260ce20f1c86a9a03e20d6480abba73c1",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 232533,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/49-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 36680
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/49.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 97290
+      }
+    ]
+  },
+  "assets/photography/zamalek/50.jpg": {
+    "originalSha256": "77d9abbd3bc712857d4bd1710cafc759a6c70bbbd1523aff7f7bf0eb01e63fbb",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 131141,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/50-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 19254
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/50.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 40454
+      }
+    ]
+  },
+  "assets/photography/zamalek/51.jpg": {
+    "originalSha256": "e6cbae04531f6848bb6869e60a0cfac57850cf5b3fef39b636abac4bfbe08200",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 262725,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/51-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 44512
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/51.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 114922
+      }
+    ]
+  },
+  "assets/photography/zamalek/52.jpg": {
+    "originalSha256": "904fd19c2b5d5934d3b9d173574c33edcab25956836c0940dfc629ffeb468bb7",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 175942,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/52-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 24420
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/52.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 63924
+      }
+    ]
+  },
+  "assets/photography/zamalek/53.jpg": {
+    "originalSha256": "29ebc1636548e41e82187931d03f357a9ee780a5239030692e83a8d1b675fcf5",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 353437,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/53-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 55490
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/53.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 165032
+      }
+    ]
+  },
+  "assets/photography/zamalek/54.jpg": {
+    "originalSha256": "4150f38938115a4cb6e77318abebda34e5be0067a6b9d93f2010e846aef49af6",
+    "originalWidth": 1280,
+    "originalHeight": 720,
+    "originalBytes": 80253,
+    "variants": [
+      {
+        "path": "assets/optimized/photography/zamalek/54-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 8800
+      },
+      {
+        "path": "assets/optimized/photography/zamalek/54.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 20866
+      }
+    ]
+  }
+}

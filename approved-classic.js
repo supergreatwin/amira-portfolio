@@ -188,7 +188,8 @@
     filmDialog.querySelector('#filmDialogStills').replaceChildren(...[...source.querySelector('.film-page-stills').children].map(x=>x.cloneNode(true)));
     filmDialog.querySelector('#filmTrailerArea').replaceChildren();
     const trailer=source.querySelector('[data-trailer]');if(trailer){const button=trailer.cloneNode(true);button.classList.add('film-trailer-button');filmDialog.querySelector('#filmTrailerArea').append(button);}
-    filmDialog.querySelector('[data-full-film]').href='film-'+id+'.html';
+    const cleanRoutes=location.hostname==='amiraabdelfadil.com'||location.hostname.endsWith('.pages.dev');
+    filmDialog.querySelector('[data-full-film]').href='film-'+id+(cleanRoutes?'':'.html');
     if(nextFilm){
       nextFilm.hidden=filmCards.length<2;
       const upcoming=filmCards[(index+1)%filmCards.length];
