@@ -23,6 +23,20 @@ The homepage uses the cream, beige, and espresso design with plum accents. Its f
 
 ## Production and mirrors
 
-`https://amiraabdelfadil.pages.dev/` is the production URL for search and analytics. The two Cloudflare projects keep their existing `PORTFOLIO_SITE_URL` values. The older Pages host redirects public HTML routes to production. GitHub Pages keeps the relative site paths and serves cross-domain canonicals pointing to the corresponding production pages. The Google verification file is copied verbatim.
+`https://amiraabdelfadil.com/` is the canonical production URL for search and consent-gated analytics. `https://amiraabdelfadil.pages.dev/` serves the same Cloudflare Pages project with a host-specific noindex header. The two Cloudflare projects keep their existing `PORTFOLIO_SITE_URL` values. The older Pages host redirects public HTML routes to production. GitHub Pages keeps the relative site paths and serves cross-domain canonicals pointing to the corresponding production pages. The Google verification file is copied verbatim.
 
 The production build uses Amira’s GA4 stream after a visitor allows analytics. Visitors can open Analytics settings in the footer to change their choice. The site measures page views, outbound link domains, and email or phone link clicks. Preview builds and mirrors do not load the Google tag.
+
+## Technical release checks
+
+Run the Cloudflare build and all regression checks before publishing:
+
+```sh
+node build.mjs --check
+PORTFOLIO_SITE_URL=https://amiraabdelfadil.pages.dev/ node pages.mjs
+node --test tests/*.test.mjs
+```
+
+`technical-seo.mjs` completes public language metadata and links to the existing clean Cloudflare URLs. `responsive-photography.mjs` selects the checked-in WebP display derivatives under `assets/optimized/photography/`; the JPEGs remain unchanged and are still used for enlargement. `cms-route-meta.js` marks empty work identifiers as noindex independently of the external CMS dependency. Valid published work remains crawlable.
+
+After release approval, the existing manual publish workflow deploys `dist/` to the Cloudflare Pages project `amiraabdelfadil`. Its GitHub secret must be configured, or an authorized maintainer can deploy that same folder with Wrangler after signing in. A successful GitHub Pages deployment is a separate mirror deployment and does not prove the custom domain received the release. Verify the custom domain after publishing.

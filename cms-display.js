@@ -14,7 +14,12 @@ const safeImage=async path=>{
   if(path.startsWith('assets/'))return new URL(path,'https://amiraabdelfadil.com/').href;
   return await signedMedia(path,55);
 };
-const empty=(message)=>{status.textContent=message||'This work is not currently available.';};
+const empty=(message)=>{
+  status.textContent=message||'This work is not currently available.';
+  let robots=document.querySelector('meta[name="robots"]');
+  if(!robots){robots=document.createElement('meta');robots.name='robots';document.head.append(robots);}
+  robots.content='noindex,follow';
+};
 const text=(id,value)=>{const el=$(id);if(el)el.textContent=value||'';};
 function updateTitle(title,description){
   document.title=title+' | Amira Abdelfadil';

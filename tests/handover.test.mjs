@@ -4,13 +4,14 @@ import {readFileSync} from 'node:fs';
 import {films} from '../content.mjs';
 import vm from 'node:vm';
 const read=f=>readFileSync(new URL('../'+f,import.meta.url),'utf8');
-test('Handover preserves separate 20 presentation records, three exhibitions and five awards in both languages',()=>{
+test('Handover preserves all 20 chronological records, including three exhibitions, and five awards in both languages',()=>{
  for(const locale of ['','ar/']){
   const screenings=read('dist/'+locale+'screenings.html');
   assert.equal((screenings.match(/class="archive-entry"/g)||[]).length,20);
-  assert.equal((screenings.match(/class="archive-group-title"/g)||[]).length,3);
-  const exhibitions=screenings.split('class="archive-group-title"')[1];
-  assert.equal((exhibitions.match(/class="archive-entry"/g)||[]).length,3);
+  assert.equal((screenings.match(/class="archive-group-title"/g)||[]).length,1);
+  const records=[...screenings.matchAll(/data-portfolio-key="screenings-(\d+)"/g)].map(match=>Number(match[1]));
+  assert.deepEqual([...records].sort((a,b)=>a-b),Array.from({length:20},(_,index)=>index));
+  for(const id of [0,1,2])assert.ok(records.includes(id),'Missing exhibition '+id);
   assert.equal((read('dist/'+locale+'awards.html').match(/class="award-feature"/g)||[]).length,5);
   assert.match(screenings,/artfacts\.net\/artist\/amira-abdel-fadil/);
   assert.doesNotMatch(read('dist/'+locale+'about.html'),/artfacts\.net|External professional profile|ملف مهني خارجي/i);
@@ -25,7 +26,7 @@ test('Homepage retains films and real popups, exposes Beyond the Frame, and remo
   const page=home.split('id="page-home"')[1].split('</section></section>')[0];
   assert.match(home,/class="content home-feature home-beyond"/);
   assert.doesNotMatch(home,/class="content section-block about-section"|home-art|home-writing|collab-preview|collaborations-section/);
-  assert.match(home,/href="beyond-the-frame.html"/);
+  assert.match(home,new RegExp('href="/'+locale+'beyond-the-frame"'));
   assert.match(home,/data-education-announcement/);
   assert.match(home,/id="filmDialog"/);
   for(const film of films)assert.ok(home.includes('popup-'+film.id));
@@ -84,7 +85,7 @@ test('Public pages use the global header without repeated home and section-retur
   const html=read('dist/'+locale+name+'.html');
   const menu=html.match(/<nav class="nav-popover"[\s\S]*?<\/nav>/)[0];
   assert.doesNotMatch(menu,/>Home<|>الرئيسية</);
-  assert.match(html,/<a\b(?=[^>]*href="index.html")(?=[^>]*aria-label=)(?=[^>]*class="brand")[^>]*>/);
+  assert.match(html,new RegExp('<a\\b(?=[^>]*href="/'+locale+'")(?=[^>]*aria-label=)(?=[^>]*class="brand")[^>]*>'));
   assert.doesNotMatch(html,/class="[^"]*\b(?:film-page-back|back-link|studio-back)\b/);
  }
 });
@@ -93,17 +94,17 @@ test('Every documentary highlights Films and switches language to the same docum
   const file='film-'+film.id+'.html';const html=read('dist/'+locale+file);
   const header=html.match(/<header\b[\s\S]*?<\/header>/)[0];
   const links=[...header.matchAll(/<a\b([^>]*)>/g)].map(x=>x[1]);
-  assert.ok(links.some(a=>a.includes('href="films.html"')&&a.includes('aria-current="location"')));
-  assert.ok(links.filter(a=>a.includes('href="art.html"')).every(a=>!a.includes('aria-current')));
-  assert.ok(links.some(a=>a.includes('class="header-aux"')&&a.includes('href="'+(locale?'../':'ar/')+file+'"')));
+  assert.ok(links.some(a=>a.includes('href="/'+locale+'films"')&&a.includes('aria-current="location"')));
+  assert.ok(links.filter(a=>a.includes('href="/'+locale+'art"')).every(a=>!a.includes('aria-current')));
+  assert.ok(links.some(a=>a.includes('class="header-aux"')&&a.includes('href="/'+(locale?'':'ar/')+file.replace(/\.html$/,'')+'"')));
  }
 });
 
 test('Endorsements omit Human Impacts Institute and Artfacts while retaining MSA in both languages',()=>{
  for(const locale of ['','ar/']){
   const html=read('dist/'+locale+'endorsements.html');
-  assert.doesNotMatch(html,/data-portfolio-key="endorsements-[57]"|Independent artist listings|ملفات الفنانين المستقلة|artfacts\.net\/artist\/amira-abdel-fadil|humanimpactsinstitute\.org/i);
-  for(const i of [0,1,2,3,4,6])assert.ok(html.includes('data-portfolio-key="endorsements-'+i+'"'));
+  assert.doesNotMatch(html,/data-portfolio-key="endorsements-5"|Independent artist listings|ملفات الفنانين المستقلة|artfacts\.net\/artist\/amira-abdel-fadil|humanimpactsinstitute\.org/i);
+  for(const i of [0,1,2,3,4,6,7])assert.ok(html.includes('data-portfolio-key="endorsements-'+i+'"'));
  }
 });
 
@@ -123,7 +124,7 @@ test('Homepage film popups can advance in the displayed order, wrap, and retain 
   const templates=new Map(ids.map(id=>['popup-'+id,{content:{querySelector(s){if(s==='[data-trailer]')return null;return {...node(),textContent:id,src:id+'.jpg',alt:id}}}}]));
   const document={getElementById:id=>id==='filmDialog'?dialog:templates.get(id),querySelectorAll:()=>cards};
   const source=read('approved-classic.js');
-  vm.runInNewContext(source.slice(source.indexOf("  const filmDialog=document.getElementById('filmDialog')"),source.indexOf("  for(const d of document.querySelectorAll('dialog'))")),{document,ar:locale==='ar/'});
+  vm.runInNewContext(source.slice(source.indexOf("  const filmDialog=document.getElementById('filmDialog')"),source.indexOf("  for(const d of document.querySelectorAll('dialog'))")),{document,ar:locale==='ar/',location:{hostname:'amiraabdelfadil.com'}});
   cards[0].events.click();assert.equal(dialog.opens,1);
   assert.equal(get('#filmDialogPosition').textContent,'01 / 05');
   get('#filmDialogPrevious').events.click();
@@ -131,7 +132,7 @@ test('Homepage film popups can advance in the displayed order, wrap, and retain 
   assert.equal(get('#filmDialogPosition').textContent,'05 / 05');
   get('#filmDialogNext').events.click();
   for(const id of [...ids.slice(1),ids[0]]){
-   get('#filmDialogNext').events.click();assert.equal(get('#filmDialogTitle').textContent,id);assert.equal(get('[data-full-film]').href,'film-'+id+'.html');assert.equal(dialog.scrollTop,0);assert.equal(dialog.opens,1);
+   get('#filmDialogNext').events.click();assert.equal(get('#filmDialogTitle').textContent,id);assert.equal(get('[data-full-film]').href,'film-'+id);assert.equal(dialog.scrollTop,0);assert.equal(dialog.opens,1);
   }
   get('#filmDialogClose').events.click();assert.equal(cards[0].focused,true);
  }

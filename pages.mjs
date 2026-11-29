@@ -6,6 +6,8 @@ import { createHash } from 'node:crypto';
 import { existsSync } from 'node:fs';
 import './days-with-amira-build.mjs';
 import { applySocialPreview } from './social-preview.mjs';
+import { applyPublicMetadata, directPublicLinks } from './technical-seo.mjs';
+import { responsivePhotography } from './responsive-photography.mjs';
 
 const root = fileURLToPath(new URL('./', import.meta.url));
 const dist = join(root, 'dist');
@@ -20,7 +22,9 @@ const searchCanonical = 'https://amiraabdelfadil.com/';
 const measurementId = 'G-B9BKV0JKJ8';
 const verificationFile = /^google[a-z0-9]+\.html$/i;
 const approvedShell = JSON.parse(await readFile(join(root, 'approved-shell.json'), 'utf8'));
-const assetRevisions = Object.fromEntries(await Promise.all(['privacy-controls.js','approved-classic.css','handover.css','approved-classic.js','cms-display.js','field-notes-native.js','theme-init.js','education-announcement.css','education-announcement.js','days-with-amira.css','days-with-amira.js','days-with-amira-editor.js','days-with-amira-editor.css'].map(async file=>[file,createHash('sha256').update(await readFile(join(root,file))).digest('hex').slice(0,12)])));
+const publicPaths = new Set([...((await readFile(join(root, 'sitemap.xml'), 'utf8')).matchAll(/<loc>([^<]+)<\/loc>/g))].map(match => new URL(match[1]).pathname));
+const photoPreviews = JSON.parse(await readFile(join(root, 'assets/optimized/photography/manifest.json'), 'utf8'));
+const assetRevisions = Object.fromEntries(await Promise.all(['privacy-controls.js','approved-classic.css','handover.css','approved-classic.js','cms-display.js','cms-route-meta.js','field-notes-native.js','theme-init.js','education-announcement.css','education-announcement.js','days-with-amira.css','days-with-amira.js','days-with-amira-editor.js','days-with-amira-editor.css'].map(async file=>[file,createHash('sha256').update(await readFile(join(root,file))).digest('hex').slice(0,12)])));
 
 // Common header for inner pages; preserve deliberately authored photographic home headers.
 // The private educational pages keep their existing Supabase authorization.
@@ -78,6 +82,7 @@ for (const directory of ['', 'ar', 'the-process']) {
         !themedSource.includes('theme.js') ? '<script src="' + prefix + 'theme.js?v=20261120site" defer></script>' : ''
       ].filter(Boolean).join('\n');
       if (themeResources) themedSource = themedSource.replace(/<\/head>/i, themeResources + '\n</head>');
+      if (!themedSource.includes('rel="icon"')) themedSource = themedSource.replace(/<\/head>/i, '<link rel="icon" href="'+prefix+'assets/portrait-title.webp" type="image/webp"></head>');
     }
     // Preserve the single authored photographic header on all four current homepages.
     // Replacing it with the generic sharedHeader caused opaque/unequal EN/AR headers
@@ -183,7 +188,6 @@ for (const directory of ['', 'ar', 'the-process']) {
         if (!html.includes('data-visual-diary')) html = html.replace(/<\/body>/i,'<dialog id="filmImageViewer" aria-label="Original image viewer"><div class="viewer-bar"><strong>Original photograph</strong><button type="button" data-viewer-close aria-label="Close photograph">Close ×</button></div><img id="filmViewerPhoto" alt=""><p id="filmViewerCaption"></p></dialog></body>');
       }
       if (approved) html=html.replace(/<link\b[^>]*href=["'][^"']*theme\.css[^"']*["'][^>]*>/gi,'');
-      if (!html.includes('rel="icon"')) html=html.replace(/<\/head>/i,'<link rel="icon" href="'+prefix+'assets/portrait-title.webp" type="image/webp"></head>');
       // Last stylesheet is authoritative; content hashes invalidate stale edge caches.
       html = html.replace(/<link\b[^>]*href=["'][^"']*approved-classic\.css[^"']*["'][^>]*>/gi,'');
       html = html.replace(/<\/head>/i,'<link rel="stylesheet" href="'+prefix+'approved-classic.css?v='+assetRevisions['approved-classic.css']+'"><link rel="stylesheet" href="'+prefix+'handover.css?v='+assetRevisions['handover.css']+'"></head>');
@@ -196,7 +200,13 @@ for (const directory of ['', 'ar', 'the-process']) {
       html=html.replace(/field-notes-native\.js(?:\?v=[a-zA-Z0-9]+)?"/g,'field-notes-native.js?v='+assetRevisions['field-notes-native.js']+'"');
       for (const [asset,hash] of Object.entries(assetRevisions)) html=html.replaceAll(asset+'"',asset+'?v='+hash+'"');
     }
-    if (isDocument && (directory === '' || directory === 'ar')) html = applySocialPreview(html, file, directory === 'ar');
+    if (isDocument && (directory === '' || directory === 'ar')) {
+      html = applyPublicMetadata(html, file, directory === 'ar', existsSync(join(root, directory === 'ar' ? '' : 'ar', file)));
+      html = applySocialPreview(html, file, directory === 'ar');
+      html = directPublicLinks(html, path, publicPaths);
+      html = responsivePhotography(html, photoPreviews);
+      if (['film.html', 'collection.html'].includes(file)) html = html.replace(/<\/head>/i, '<script defer src="' + prefix + 'cms-route-meta.js?v=' + assetRevisions['cms-route-meta.js'] + '"></script></head>');
+    }
     // Apply the branded canonical domain to public HTML and discovery files.
     const seoOutput = isDocument || ['robots.txt', 'sitemap.xml'].includes(file)
       ? html.replaceAll(site.url, searchCanonical)
@@ -237,6 +247,7 @@ await writeFile(join(dist, '404.html'), `<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Page not found | Amira Abdelfadil</title>
+<link rel="icon" href="/assets/portrait-title.webp" type="image/webp">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
