@@ -21,3 +21,8 @@
 .writing-feature-editor .ed-actions{margin-top:20px}
 @media(max-width:700px){#page-writing .writing-card-grid{grid-template-columns:1fr}#canvas #page-writing .writing-card{padding:20px}}
 @media(max-width:520px){.writing-feature-row{grid-template-columns:1fr;gap:8px}.writing-feature-row .ed-field{max-width:150px}#page-writing .writing-featured{padding-bottom:28px;margin-bottom:28px}}
+
+/* Keep the featured article in the approved plum and cream palette in both themes. */
+#canvas #page-writing .writing-card[data-writing-id="to-create-again"]{background:#743b49;border-color:#743b49;color:#f8f4ec}
+#canvas #page-writing .writing-card[data-writing-id="to-create-again"] .writing-card-copy > span,
+#canvas #page-writing .writing-card[data-writing-id="to-create-again"] .writing-card-arrow{color:inherit}
