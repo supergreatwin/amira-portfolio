@@ -14,6 +14,9 @@ node build.mjs --check && PORTFOLIO_SITE_URL=https://amira-portfolio-ds4.pages.d
 
 ## Update content
 
+- The Editorial Desk has a **Writing · Manage featured articles** panel for the five external articles already on the Writing page. Check an article, set its numeric display order (lower numbers first), and save to update both languages. Unchecked articles remain in the collection below, with no duplicates. No articles are featured by default. The original English publication titles and categories remain English on the Arabic page, as before.
+- Featured selections use the existing `cms_sections` registry under `writing_features`, protected by its existing editor/admin policies. Database setup is in `supabase/writing-features.sql`. The separate journal **Featured entry** checkbox does not curate these external links. Future catalog additions belong in `writing-model.mjs` and the bilingual static fallback pages. If settings cannot load, every original article stays available below the Featured Articles heading.
+
 - Edit film metadata, synopses, credits, stills, social links, or writing in `content.mjs`. Runtimes use whole seconds and appear only when verified. Label poster crops as poster details.
 - Edit `index.html`, `home.css`, and `home.js` for the original homepage layout and film popups. Run `node build.mjs` to update the standalone pages and SEO files. Run `node build.mjs --check` to validate required files and published documentary metadata without rejecting hand-curated markup.
 - Keep original images under `assets/`. Place same-aspect-ratio full-size and 480px-wide WebP derivatives in `assets/optimized/` using the original basename, for example `mamina-02.webp` and `mamina-02-480.webp`. JPG remains the fallback and original-size lightbox image.
