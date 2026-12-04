@@ -69,6 +69,7 @@ jobs:
           ! grep -q 'amiras-newsletter-beec8a' dist/ar/notes.html
       - name: Verify approved classic design and original media
         run: |
+          node --test tests/writing-features.test.mjs
           node --check approved-classic.js
           node --check pages.mjs
           node --input-type=module --check < days-with-amira.js

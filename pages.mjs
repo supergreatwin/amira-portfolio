@@ -24,7 +24,7 @@ const verificationFile = /^google[a-z0-9]+\.html$/i;
 const approvedShell = JSON.parse(await readFile(join(root, 'approved-shell.json'), 'utf8'));
 const publicPaths = new Set([...((await readFile(join(root, 'sitemap.xml'), 'utf8')).matchAll(/<loc>([^<]+)<\/loc>/g))].map(match => new URL(match[1]).pathname));
 const photoPreviews = JSON.parse(await readFile(join(root, 'assets/optimized/photography/manifest.json'), 'utf8'));
-const assetRevisions = Object.fromEntries(await Promise.all(['privacy-controls.js','approved-classic.css','handover.css','approved-classic.js','cms-display.js','cms-route-meta.js','field-notes-native.js','field-notes-native.css','theme-init.js','education-announcement.css','education-announcement.js','days-with-amira.css','days-with-amira.js','days-with-amira-editor.js','days-with-amira-editor.css'].map(async file=>[file,createHash('sha256').update(await readFile(join(root,file))).digest('hex').slice(0,12)])));
+const assetRevisions = Object.fromEntries(await Promise.all(['writing-public.js','writing-editor.js','writing-features.css','privacy-controls.js','approved-classic.css','handover.css','approved-classic.js','cms-display.js','cms-route-meta.js','field-notes-native.js','field-notes-native.css','theme-init.js','education-announcement.css','education-announcement.js','days-with-amira.css','days-with-amira.js','days-with-amira-editor.js','days-with-amira-editor.css'].map(async file=>[file,createHash('sha256').update(await readFile(join(root,file))).digest('hex').slice(0,12)])));
 
 // Common header for inner pages; preserve deliberately authored photographic home headers.
 // The private educational pages keep their existing Supabase authorization.
@@ -61,7 +61,7 @@ await cp(join(root, 'the-process'), join(dist, 'the-process'), { recursive: true
 
 for (const directory of ['', 'ar', 'the-process']) {
   const files = await readdir(join(root, directory));
-  for (const file of files.filter(name => /\.(?:html|css|js)$/.test(name) || ['homepage-photo-guard.mjs', 'days-with-amira-model.mjs', 'robots.txt', 'sitemap.xml'].includes(name))) {
+  for (const file of files.filter(name => /\.(?:html|css|js)$/.test(name) || ['writing-model.mjs', 'homepage-photo-guard.mjs', 'days-with-amira-model.mjs', 'robots.txt', 'sitemap.xml'].includes(name))) {
     const path = join(directory, file);
     const source = await readFile(join(root, path), 'utf8');
     const output = join(dist, path);
@@ -244,7 +244,8 @@ await writeFile(join(dist, '_headers'),
   'https://amiraabdelfadil.pages.dev/*\n  X-Robots-Tag: noindex\n' +
   '/editorial.js\n  Cache-Control: no-store\n' +
   '/cms-core.js\n  Cache-Control: no-store\n' +
-  '/days-with-amira-model.mjs\n  Cache-Control: no-cache\n');
+  '/days-with-amira-model.mjs\n  Cache-Control: no-cache\n' +
+  '/writing-model.mjs\n  Cache-Control: no-cache\n');
 
 await writeFile(join(dist, '404.html'), `<!doctype html>
 <html lang="en">
