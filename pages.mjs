@@ -5,6 +5,7 @@ import { site } from './content.mjs';
 import { createHash } from 'node:crypto';
 import { existsSync } from 'node:fs';
 import './days-with-amira-build.mjs';
+import './writing-build.mjs';
 import { applySocialPreview } from './social-preview.mjs';
 import { applyPublicMetadata, directPublicLinks } from './technical-seo.mjs';
 import { responsivePhotography } from './responsive-photography.mjs';
@@ -24,7 +25,7 @@ const verificationFile = /^google[a-z0-9]+\.html$/i;
 const approvedShell = JSON.parse(await readFile(join(root, 'approved-shell.json'), 'utf8'));
 const publicPaths = new Set([...((await readFile(join(root, 'sitemap.xml'), 'utf8')).matchAll(/<loc>([^<]+)<\/loc>/g))].map(match => new URL(match[1]).pathname));
 const photoPreviews = JSON.parse(await readFile(join(root, 'assets/optimized/photography/manifest.json'), 'utf8'));
-const assetRevisions = Object.fromEntries(await Promise.all(['writing-public.js','writing-editor.js','writing-features.css','privacy-controls.js','approved-classic.css','handover.css','approved-classic.js','cms-display.js','cms-route-meta.js','field-notes-native.js','field-notes-native.css','theme-init.js','education-announcement.css','education-announcement.js','days-with-amira.css','days-with-amira.js','days-with-amira-editor.js','days-with-amira-editor.css'].map(async file=>[file,createHash('sha256').update(await readFile(join(root,file))).digest('hex').slice(0,12)])));
+const assetRevisions = Object.fromEntries(await Promise.all(['writing-article.css','writing-public.js','writing-editor.js','writing-features.css','privacy-controls.js','approved-classic.css','handover.css','approved-classic.js','cms-display.js','cms-route-meta.js','field-notes-native.js','field-notes-native.css','theme-init.js','education-announcement.css','education-announcement.js','days-with-amira.css','days-with-amira.js','days-with-amira-editor.js','days-with-amira-editor.css'].map(async file=>[file,createHash('sha256').update(await readFile(join(root,file))).digest('hex').slice(0,12)])));
 
 // Common header for inner pages; preserve deliberately authored photographic home headers.
 // The private educational pages keep their existing Supabase authorization.
@@ -150,7 +151,7 @@ for (const directory of ['', 'ar', 'the-process']) {
       newHeader=newHeader.replace(/(<a\b[^>]*href="days-with-amira\.html"[^>]*>)[^<]*(<\/a>)/g,'$1'+(ar?'أيام مع أميرة':'Days with Amira')+'$2');
       const parentSection = /^film(?:-|\.html)/.test(file) ? 'films.html'
         : ['italy.html','alexandria.html','west-el-balad.html','zamalek.html','between-stone-and-sea.html','collection.html'].includes(file) ? 'art.html'
-        : file === 'journal.html' ? 'writing.html'
+        : ['journal.html','to-create-again.html'].includes(file) ? 'writing.html'
         : ['collaborate.html','pitch.html'].includes(file) ? 'notes.html' : null;
       if (parentSection) {
         newHeader = newHeader.replace(/ aria-current="(?:page|location)"/g,'')
