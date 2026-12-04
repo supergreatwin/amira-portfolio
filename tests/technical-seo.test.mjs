@@ -7,7 +7,7 @@ const urls=[...read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map(match=>
 const routes=new Set(urls.map(url=>new URL(url).pathname));
 
 test('Every sitemap URL has an existing indexable page, a matching canonical and reciprocal language links',()=>{
-  assert.equal(urls.length,56);assert.equal(routes.size,urls.length);
+  assert.equal(urls.length,58);assert.equal(routes.size,urls.length);
   const descriptions=new Set();
   for(const url of urls){
     const path=new URL(url).pathname;
