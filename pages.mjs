@@ -6,6 +6,7 @@ import { createHash } from 'node:crypto';
 import { existsSync } from 'node:fs';
 import './days-with-amira-build.mjs';
 import './writing-build.mjs';
+import {articles as writingArticles} from './writing-model.mjs';
 import { applySocialPreview } from './social-preview.mjs';
 import { applyPublicMetadata, directPublicLinks } from './technical-seo.mjs';
 import { responsivePhotography } from './responsive-photography.mjs';
@@ -151,7 +152,7 @@ for (const directory of ['', 'ar', 'the-process']) {
       newHeader=newHeader.replace(/(<a\b[^>]*href="days-with-amira\.html"[^>]*>)[^<]*(<\/a>)/g,'$1'+(ar?'أيام مع أميرة':'Days with Amira')+'$2');
       const parentSection = /^film(?:-|\.html)/.test(file) ? 'films.html'
         : ['italy.html','alexandria.html','west-el-balad.html','zamalek.html','between-stone-and-sea.html','collection.html'].includes(file) ? 'art.html'
-        : ['journal.html','to-create-again.html'].includes(file) ? 'writing.html'
+        : (file==='journal.html' || writingArticles.some(article=>article.internal && article.url===file)) ? 'writing.html'
         : ['collaborate.html','pitch.html'].includes(file) ? 'notes.html' : null;
       if (parentSection) {
         newHeader = newHeader.replace(/ aria-current="(?:page|location)"/g,'')

@@ -1,5 +1,5 @@
 import {cms,isEditor,node} from './cms-core.js';
-import {articles,validateSelection} from './writing-model.mjs';
+import {articles,validateSelection,resolveSelection,articlePlacement} from './writing-model.mjs';
 
 const root=document.querySelector('[data-writing-editor]');
 const ar=document.documentElement.lang==='ar';
@@ -12,14 +12,14 @@ async function load() {
   if(authError || !isEditor(auth?.user))throw Error(say('Sign in to the Editorial Desk first.','سجّلي الدخول إلى المكتب التحريري أولًا.'));
   const {data,error}=await cms.from('cms_sections').select('body_en,updated_at').eq('key','writing_features').single();
   if(error)throw error;
-  const selection=validateSelection(data.body_en);
+  const selection=resolveSelection(data.body_en);
   revision=data.updated_at;
   const form=node('form'), note=node('p','ed-muted',say('Choose which articles appear in Articles and set their order. Unchecked articles remain in All Writings below. Saving updates both languages.','اختاري المقالات التي تظهر في قسم المقالات وحددي ترتيبها. تبقى المقالات الأخرى ضمن جميع الكتابات أدناه. يُحدّث الحفظ اللغتين.'));
   form.append(note);
   articles.forEach((article,index)=>{
     const setting=selection.articles.find(row=>row.id===article.id);
     const row=node('div','writing-feature-row'),label=node('label','ed-check'),check=node('input');
-    check.type='checkbox';check.name=article.id+'-featured';check.checked=setting?.featured===true;
+    check.type='checkbox';check.name=article.id+'-featured';check.checked=!!(setting?.featured || setting?.inArticles);
     const title=node('span','',article.title);title.lang='en';title.dir='ltr';label.append(check,title);
     const field=node('div','ed-field'),orderLabel=node('label','',say('Display order','ترتيب العرض')),order=node('input');
     order.id='writing-order-'+article.id;orderLabel.htmlFor=order.id;
@@ -38,7 +38,9 @@ async function load() {
     try {
       const {data:current,error:currentError}=await cms.auth.getUser();
       if(currentError || !isEditor(current?.user))throw Error(say('Sign in again before saving.','سجّلي الدخول مجددًا قبل الحفظ.'));
-      const value=validateSelection({version:1,articles:articles.map(article=>({id:article.id,featured:form.elements.namedItem(article.id+'-featured').checked,order:Number(form.elements.namedItem(article.id+'-order').value)}))});
+      const value=validateSelection({version:1,articles:articles.map(article=>articlePlacement(
+        article,form.elements.namedItem(article.id+'-featured').checked,Number(form.elements.namedItem(article.id+'-order').value)
+      ))});
       const {data:saved,error:saveError}=await cms.from('cms_sections').update({body_en:JSON.stringify(value),enabled:true,updated_by:current.user.id,updated_at:new Date().toISOString()}).eq('key','writing_features').eq('updated_at',revision).select('updated_at').single();
       if(saveError)throw Error(say('Could not save. Reopen this panel to reload the latest settings, then try again.','تعذّر الحفظ. أغلقي اللوحة وافتحيها لتحميل أحدث الإعدادات، ثم حاولي مجددًا.'));
       revision=saved.updated_at;
