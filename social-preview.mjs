@@ -36,8 +36,8 @@ const entries = {
   ],
   "writing.html": [
     "assets/days-with-amira/memory-10.jpg",
-    "Writing",
-    "الكتابة",
+    "Notebook",
+    "دفتر الملاحظات",
     "A collection of essays on memory, identity, the creative process and taking chances.",
     "مجموعة مقالات عن الذاكرة والهوية والعملية الإبداعية وخوض التجارب.",
     "Printed photographs arranged on a table",
