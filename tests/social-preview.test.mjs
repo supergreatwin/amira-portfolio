@@ -28,7 +28,8 @@ test('Curated bilingual page images and preview copy remain authoritative',()=>{
  for(const ar of [false,true]){
   const html=applySocialPreview(publicPage,'writing.html',ar);
   assert.match(html,/assets\/days-with-amira\/memory-10.jpg/);
-  assert.match(html,new RegExp(ar?'الكتابة':'Writing'));
+  assert.match(html,new RegExp('property="og:title" content="'+(ar?'دفتر الملاحظات':'Notebook')+' \\|'));
+  assert.match(html,new RegExp('name="twitter:title" content="'+(ar?'دفتر الملاحظات':'Notebook')+' \\|'));
   assert.doesNotMatch(html,/mamina-02/);
  }
 });

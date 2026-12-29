@@ -1,6 +1,6 @@
 // Existing publication links plus the articles explicitly supplied by the owner.
 export const articles = [
-  {id:'to-create-again',category:'notebook',title:'To Create Again.',url:'to-create-again.html',internal:true,publication:'Notebook · December 2026',excerpt:'On creative paralysis, rediscovery, and the quiet courage to begin again.'},
+  {id:'to-create-again',category:'personal',title:'To Create Again.',url:'to-create-again.html',internal:true,publication:'Personal essay · December 2026',excerpt:'On creative paralysis, rediscovery, and the quiet courage to begin again.'},
   {id:'where-cairo-goes-quiet',category:'culture',title:'Where Cairo Goes Quiet',url:'where-cairo-goes-quiet.html',internal:true,publication:'Art & Culture · December 2026',excerpt:'On the spaces we inhabit, the selves we reveal, and what it means to feel at home.',regularOrder:1},
   {id:'capturing-memories',category:'personal',title:'The Beauty of Capturing Memories',url:'https://thought.is/the-beauty-of-capturing-memories/'},
   {id:'masterpiece',category:'personal',title:'Maybe One Day I’ll Write a Masterpiece',url:'https://thought.is/maybe-one-day-ill-write-a-masterpiece/'},
@@ -49,7 +49,7 @@ const escape=value=>value.replaceAll('&','&amp;').replaceAll('<','&lt;').replace
 const articleLink=(article,ar)=>`<a class="essay-link writing-card" data-writing-id="${article.id}" href="${escape(article.url)}" lang="en" dir="ltr"${article.internal?'':' target="_blank" rel="noopener noreferrer"'}><span class="writing-card-copy"><span class="writing-card-title">${escape(article.title)}</span><span class="writing-card-meta">${escape(article.publication || (article.url.includes('movieweb.com')?'MovieWeb':'Thought.is'))}</span>${article.excerpt?`<span class="writing-card-excerpt">${escape(article.excerpt)}</span>`:''}</span><span class="writing-card-arrow" aria-hidden="true">${article.internal?'→':'↗'}</span></a>`;
 export function renderWriting(selection=initialSelection(),locale='en') {
   const ar=locale==='ar', {listed,remaining}=partitionArticles(selection);
-  const groups=[['notebook','Notebook'],['personal','Personal essays'],['culture','Essays on art and culture']].map(([key,label])=>{
+  const groups=[['personal','Personal essays'],['culture','Essays on art and culture']].map(([key,label])=>{
     const entries=remaining.filter(article=>article.category===key);
     return entries.length ? `<section class="essay-group" lang="en" dir="ltr" aria-labelledby="writing-${key}"><h3 class="essay-label" id="writing-${key}">${label}</h3><div class="writing-card-grid">${entries.map(article=>articleLink(article,ar)).join('')}</div></section>` : '';
   }).join('');

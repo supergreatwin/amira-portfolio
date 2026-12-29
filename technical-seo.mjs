@@ -11,7 +11,7 @@ const descriptions = {
   'writing.html': ['Essays by Amira Abdelfadil on memory, identity, the creative process and taking chances.', 'مقالات أميرة عبد الفضيل عن الذاكرة والهوية والعملية الإبداعية وخوض التجارب.'],
   'contact.html': ['Contact Amira Abdelfadil about films, photography, writing and creative collaborations.', 'تواصل مع أميرة عبد الفضيل بشأن الأفلام والتصوير والكتابة والتعاون الإبداعي.'],
   'collaborations.html': ['Discover Amira Abdelfadil’s documentary collaborations and upcoming creative projects.', 'اكتشف تعاونات أميرة عبد الفضيل في الأفلام الوثائقية ومشروعاتها الإبداعية القادمة.'],
-  'notes.html': ['Subscribe to Notebook for updates from Amira Abdelfadil’s creative desk and upcoming educational content.', 'اشترك في دفتر الملاحظات لتصلك أخبار أعمال أميرة عبد الفضيل ومحتواها التعليمي القادم.'],
+  'notes.html': ['Film funding, grants, festivals and creative opportunities shared by Amira Abdelfadil.', 'فرص التمويل والمنح والمهرجانات والمسارات الإبداعية، من أميرة عبد الفضيل.'],
   'screenings.html': ['A chronological archive of film festivals, screenings and exhibitions featuring Amira Abdelfadil’s work.', 'أرشيف زمني للمهرجانات السينمائية والعروض والمعارض التي شاركت فيها أعمال أميرة عبد الفضيل.'],
   'awards.html': ['Awards and distinctions received by Amira Abdelfadil’s documentary films, with festival and production details.', 'الجوائز والتكريمات التي حصلت عليها أفلام أميرة عبد الفضيل الوثائقية، مع تفاصيل المهرجانات والإنتاج.']
 };
