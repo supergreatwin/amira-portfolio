@@ -68,3 +68,30 @@ test('Opportunities announcement is localized on both published homepages only',
  }
  assert.ok(exists('dist/education-announcement.css'));assert.ok(exists('dist/education-announcement.js'));
 });
+
+test('Work with Amira is a localized burger-menu-only page with services and a direct community link',()=>{
+ for(const locale of ['','ar/']){
+  const route='/'+locale+'work-with-amira';
+  const label=locale?'العمل مع أميرة':'Work with Amira';
+  for(const page of ['index','films','art','writing','notes','collaborations','about','contact','work-with-amira']){
+   const html=read('dist/'+locale+page+'.html');
+   const menu=html.match(/<nav\b[^>]*id="siteMenu"[^>]*>[\s\S]*?<\/nav>/i)?.[0];
+   const primary=html.match(/<nav\b[^>]*class="header-primary-links"[^>]*>[\s\S]*?<\/nav>/i)?.[0];
+   assert.ok(menu,locale+page);assert.ok(primary,locale+page);
+   assert.equal((menu.match(new RegExp('href="'+route+'"','g'))||[]).length,1);
+   assert.ok(menu.includes('href="'+route+'">'+label));
+   assert.ok(!primary.includes(route));
+  }
+  const html=read('dist/'+locale+'work-with-amira.html');
+  assert.match(html,/<html lang="(?:en|ar)" dir="(?:ltr|rtl)"/);
+  assert.match(html,/<a aria-current="page" href="(?:\/ar)?\/work-with-amira">/);
+  assert.match(html,/work-with-amira\.css\?v=/);
+  const list=html.match(/<ul class="work-services-list">([\s\S]*?)<\/ul>/)?.[1];
+  assert.ok(list);assert.equal((list.match(/<li>/g)||[]).length,6);
+  assert.match(html,/class="outlined work-enquiry" href="(?:\/ar)?\/contact"/);
+  assert.ok(html.indexOf('work-services-list')<html.indexOf('work-community-join'));
+  assert.match(html,/class="filled work-community-join" href="https:\/\/chat\.whatsapp\.com\/FRCGRZUXYhSApg8PCEbcUv" target="_blank" rel="noopener noreferrer nofollow"/);
+  assert.doesNotMatch(html,/<(?:iframe|script)\b[^>]*src="[^"]*whatsapp\.com/);
+ }
+ assert.ok(exists('dist/work-with-amira.css'));
+});
