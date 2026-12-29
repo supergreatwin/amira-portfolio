@@ -147,7 +147,7 @@ for (const directory of ['', 'ar', 'the-process']) {
       const ar = directory === 'ar';
       const approved = html.includes('data-approved-classic');
       const key = (ar ? 'ar/' : '') + file;
-      let newHeader = (approvedShell.headers[key] || approvedShell.headers[(ar?'ar/':'')+(file==='work-with-amira.html'?'contact.html':'art.html')])
+      let newHeader = (approvedShell.headers[key] || approvedShell.headers[(ar?'ar/':'')+'art.html'])
         .replace(/<a\b[^>]*href="index\.html"[^>]*>(?:Home|الرئيسية)<\/a>/g,'');
       newHeader=newHeader.replace(/(<a\b[^>]*href="days-with-amira\.html"[^>]*>)[^<]*(<\/a>)/g,'$1'+(ar?'أيام مع أميرة':'Days with Amira')+'$2');
       const parentSection = /^film(?:-|\.html)/.test(file) ? 'films.html'
@@ -162,10 +162,6 @@ for (const directory of ['', 'ar', 'the-process']) {
         const alternate = (ar?'../':'ar/')+file;
         newHeader = newHeader.replace(/<a\b[^>]*class="header-aux"[^>]*>/,tag=>tag.replace(/href="[^"]*"/,'href="'+alternate+'"'));
       }
-      // Work with Amira is a burger-menu-only entry, shared by both locales.
-      const workPage = file === 'work-with-amira.html';
-      if (workPage) newHeader = newHeader.replace(/ aria-current="(?:page|location)"/g,'');
-      newHeader = newHeader.replace('<div class="nav-foot">','<a'+(workPage?' aria-current="page"':'')+' href="work-with-amira.html">'+(ar?'العمل مع أميرة':'Work with Amira')+'</a><div class="nav-foot">');
       // Generate real inline navigation icons in the HTML (no emoji glyph or runtime dependency).
       const menuArrow='<svg class="amira-menu-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="'+(ar?'M17 17 7 7m10 0H7v10':'M7 17 17 7M7 7h10v10')+'"/></svg>';
       newHeader=newHeader.replace(/<nav\b[^>]*id="siteMenu"[^>]*>[\s\S]*?<\/nav>/i,menu=>menu.replace(/<a\b[^>]*>[\s\S]*?<\/a>/gi,link=>link.replace(/<\/a>$/i,menuArrow+'</a>')));
