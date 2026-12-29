@@ -44,19 +44,26 @@ test('One classic header, real legal controls, no obsolete public design switche
  for(const file of ['editorial.html','ar/editorial.html','content-studio.html'])assert.doesNotMatch(read('dist/'+file),/data-site-design-control|homepage-layout-editor\.js/);
 });
 
-test('Notebook announcement is restored on both published homepages only',()=>{
+test('Opportunities announcement is localized on both published homepages only',()=>{
  for(const locale of ['','ar/']){
   const html=read('dist/'+locale+'index.html');
   assert.equal((html.match(/data-education-announcement\b/g)||[]).length,1);
   assert.match(html,/education-announcement\.css\?v=/);
   assert.match(html,/education-announcement\.js\?v=/);
-  assert.match(html,/Notebook/);
+  const announcement=html.match(/<aside class="education-announcement"[\s\S]*?<\/aside>/)?.[0];
+  assert.ok(announcement,'Missing homepage announcement: '+locale);
+  assert.match(announcement,locale?/اشترك في فرص/:/Subscribe to Opportunities/);
+  assert.doesNotMatch(announcement,/Notebook|دفتر الملاحظات|Field Notes/);
+  assert.match(announcement,/<input\b[^>]*name="consent"[^>]*required/);
   assert.match(html,/data-education-signup/);
   assert.match(html,/aria-controls="education-signup"/);
   assert.match(html,/data-field-notes-form/);
   assert.match(html,/field-notes-native\.js\?v=/);
-  assert.doesNotMatch(html.match(/<aside class="education-announcement"[\s\S]*?<\/aside>/)[0],/Field Notes/);
-  assert.match(read('dist/'+locale+'notes.html'),/data-field-notes-form/);
+  const notes=read('dist/'+locale+'notes.html');
+  const writing=read('dist/'+locale+'writing.html');
+  assert.match(notes,/data-field-notes-form/);
+  assert.match(notes,locale?/<h1>فرص\.<\/h1>/:/<h1>Opportunities\.<\/h1>/);
+  assert.match(writing,locale?/<h1>دفتر الملاحظات\.<\/h1>/:/<h1>Notebook\.<\/h1>/);
   for(const page of ['films','art','writing','notes','beyond-the-frame'])assert.doesNotMatch(read('dist/'+locale+page+'.html'),/data-education-announcement|education-announcement\.js/);
  }
  assert.ok(exists('dist/education-announcement.css'));assert.ok(exists('dist/education-announcement.js'));
