@@ -95,3 +95,15 @@ test('Work with Amira is a localized burger-menu-only page with services and a d
  }
  assert.ok(exists('dist/work-with-amira.css'));
 });
+
+test('Authored homepages and approved shell each contain the shared Work with Amira entry',()=>{
+ const shell=JSON.parse(read('approved-shell.json'));
+ for(const [key,header] of Object.entries(shell.headers)){
+  assert.equal((header.match(/href="work-with-amira\.html"/g)||[]).length,1,key);
+ }
+ for(const locale of ['','ar/']){
+  const home=read(locale+'index.html');
+  assert.ok(home.includes('href="/'+locale+'work-with-amira"'));
+  assert.ok(shell.headers[locale+'work-with-amira.html']);
+ }
+});
