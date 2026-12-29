@@ -26,7 +26,7 @@ const verificationFile = /^google[a-z0-9]+\.html$/i;
 const approvedShell = JSON.parse(await readFile(join(root, 'approved-shell.json'), 'utf8'));
 const publicPaths = new Set([...((await readFile(join(root, 'sitemap.xml'), 'utf8')).matchAll(/<loc>([^<]+)<\/loc>/g))].map(match => new URL(match[1]).pathname));
 const photoPreviews = JSON.parse(await readFile(join(root, 'assets/optimized/photography/manifest.json'), 'utf8'));
-const assetRevisions = Object.fromEntries(await Promise.all(['writing-article.css','writing-public.js','writing-editor.js','writing-features.css','privacy-controls.js','approved-classic.css','handover.css','approved-classic.js','cms-display.js','cms-route-meta.js','field-notes-native.js','field-notes-native.css','theme-init.js','education-announcement.css','education-announcement.js','days-with-amira.css','days-with-amira.js','days-with-amira-editor.js','days-with-amira-editor.css'].map(async file=>[file,createHash('sha256').update(await readFile(join(root,file))).digest('hex').slice(0,12)])));
+const assetRevisions = Object.fromEntries(await Promise.all(['work-with-amira.css','writing-article.css','writing-public.js','writing-editor.js','writing-features.css','privacy-controls.js','approved-classic.css','handover.css','approved-classic.js','cms-display.js','cms-route-meta.js','field-notes-native.js','field-notes-native.css','theme-init.js','education-announcement.css','education-announcement.js','days-with-amira.css','days-with-amira.js','days-with-amira-editor.js','days-with-amira-editor.css'].map(async file=>[file,createHash('sha256').update(await readFile(join(root,file))).digest('hex').slice(0,12)])));
 
 // Common header for inner pages; preserve deliberately authored photographic home headers.
 // The private educational pages keep their existing Supabase authorization.
@@ -37,8 +37,8 @@ function sharedHeader(source, directory, filename) {
     ? [['الأفلام','../films.html'],['الفن والتصوير','art.html'],['دفتر الملاحظات','writing.html']]
     : [['Films','films.html'],['Art & Photography','art.html'],['Notebook','writing.html']];
   const extra = arabic
-    ? [['الرئيسية','index.html'],['فرص','notes.html'],['التعاونات','collaborations.html'],['التوصيات','endorsements.html'],['العروض والمعارض','screenings.html'],['الجوائز','awards.html'],['خارج الإطار','beyond-the-frame.html'],['أيام مع أميرة','days-with-amira.html'],['عن أميرة','../about.html'],['التواصل','contact.html']]
-    : [['Home','index.html'],['Opportunities','notes.html'],['Collaborations','collaborations.html'],['Endorsements','endorsements.html'],['Screenings & Exhibitions','screenings.html'],['Awards','awards.html'],['Beyond the Frame','beyond-the-frame.html'],['أيام مع أميرة','days-with-amira.html'],['About','about.html'],['Contact','contact.html']];
+    ? [['الرئيسية','index.html'],['فرص','notes.html'],['العمل مع أميرة','work-with-amira.html'],['التعاونات','collaborations.html'],['التوصيات','endorsements.html'],['العروض والمعارض','screenings.html'],['الجوائز','awards.html'],['خارج الإطار','beyond-the-frame.html'],['أيام مع أميرة','days-with-amira.html'],['عن أميرة','../about.html'],['التواصل','contact.html']]
+    : [['Home','index.html'],['Opportunities','notes.html'],['Work with Amira','work-with-amira.html'],['Collaborations','collaborations.html'],['Endorsements','endorsements.html'],['Screenings & Exhibitions','screenings.html'],['Awards','awards.html'],['Beyond the Frame','beyond-the-frame.html'],['أيام مع أميرة','days-with-amira.html'],['About','about.html'],['Contact','contact.html']];
   const link = ([text,url], mobileOnly) => '<a'+(mobileOnly?' class="menu-mobile-only"':'')+' href="'+(arabic?url:prefix+url)+'">'+text.replaceAll('&','&amp;')+'</a>';
   const direct = primary.map(item=>link(item,false)).join('');
   const dropdown = primary.map(item=>link(item,true)).join('') + extra.map(item=>link(item,false)).join('');
@@ -147,7 +147,7 @@ for (const directory of ['', 'ar', 'the-process']) {
       const ar = directory === 'ar';
       const approved = html.includes('data-approved-classic');
       const key = (ar ? 'ar/' : '') + file;
-      let newHeader = (approvedShell.headers[key] || approvedShell.headers[(ar?'ar/':'')+'art.html'])
+      let newHeader = (approvedShell.headers[key] || approvedShell.headers[(ar?'ar/':'')+(file==='work-with-amira.html'?'contact.html':'art.html')])
         .replace(/<a\b[^>]*href="index\.html"[^>]*>(?:Home|الرئيسية)<\/a>/g,'');
       newHeader=newHeader.replace(/(<a\b[^>]*href="days-with-amira\.html"[^>]*>)[^<]*(<\/a>)/g,'$1'+(ar?'أيام مع أميرة':'Days with Amira')+'$2');
       const parentSection = /^film(?:-|\.html)/.test(file) ? 'films.html'
@@ -162,6 +162,10 @@ for (const directory of ['', 'ar', 'the-process']) {
         const alternate = (ar?'../':'ar/')+file;
         newHeader = newHeader.replace(/<a\b[^>]*class="header-aux"[^>]*>/,tag=>tag.replace(/href="[^"]*"/,'href="'+alternate+'"'));
       }
+      // Work with Amira is a burger-menu-only entry, shared by both locales.
+      const workPage = file === 'work-with-amira.html';
+      if (workPage) newHeader = newHeader.replace(/ aria-current="(?:page|location)"/g,'');
+      newHeader = newHeader.replace('<div class="nav-foot">','<a'+(workPage?' aria-current="page"':'')+' href="work-with-amira.html">'+(ar?'العمل مع أميرة':'Work with Amira')+'</a><div class="nav-foot">');
       // Generate real inline navigation icons in the HTML (no emoji glyph or runtime dependency).
       const menuArrow='<svg class="amira-menu-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="'+(ar?'M17 17 7 7m10 0H7v10':'M7 17 17 7M7 7h10v10')+'"/></svg>';
       newHeader=newHeader.replace(/<nav\b[^>]*id="siteMenu"[^>]*>[\s\S]*?<\/nav>/i,menu=>menu.replace(/<a\b[^>]*>[\s\S]*?<\/a>/gi,link=>link.replace(/<\/a>$/i,menuArrow+'</a>')));
