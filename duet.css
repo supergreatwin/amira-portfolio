@@ -78,3 +78,48 @@
 
 /* Keep the signup honeypot off screen on the inline-start side in RTL. */
 html[dir=rtl] .fn-trap {left:auto;right:-9999px}
+
+/* Homepage portrait heading */
+@font-face {
+  font-family:"Aref Ruqaa";
+  src:url("/assets/duet/aref-ruqaa/ArefRuqaa-Regular.ttf") format("truetype");
+  font-weight:400;
+  font-style:normal;
+  font-display:swap;
+}
+#canvas #page-home .hero.classic-original{padding-top:clamp(32px,3.5vw,58px)}
+#canvas #page-home .hero-content .hero-kicker{
+ display:flex;align-items:center;justify-content:center;gap:16px;font:600 12px/1.35 var(--font-body);
+ color:var(--wine);letter-spacing:.19em;margin:0 auto;
+}
+#canvas #page-home .hero-kicker:before,#canvas #page-home .hero-kicker:after{
+ content:"";height:1px;width:clamp(28px,4vw,54px);background:currentColor;opacity:.55
+}
+#canvas #page-home .hero-content .hero-title{
+ font:400 clamp(36px,8.3vw,126px)/1.08 var(--font-literary);
+ letter-spacing:-.04em;word-spacing:.04em;margin:10px auto 16px;white-space:normal;text-wrap:balance;
+}
+#canvas #page-home .hero-content .hero-title em{
+ color:var(--wine);font-weight:400;font-style:italic;letter-spacing:-.04em;
+}
+#canvas #page-home .hero-content .hero-intro{
+ font:400 clamp(17px,1.5vw,21px)/1.46 var(--font-body);letter-spacing:-.014em;
+ max-width:55ch;margin:auto;text-wrap:balance;
+}
+#canvas #page-home .hero-content .hero-cta{margin-top:22px}
+#canvas #page-home .hero-content .hero-cta a{flex:0 1 auto}
+#canvas[dir=rtl] #page-home .hero-content .hero-kicker{font-size:16px;letter-spacing:0}
+#canvas[dir=rtl] #page-home .hero-content .hero-title,#canvas[dir=rtl] #page-home .hero-content .hero-title em{
+ font-family:"Aref Ruqaa",serif;font-style:normal;font-weight:400;letter-spacing:0;line-height:1.46
+}
+#canvas[dir=rtl] #page-home .hero-content .hero-title{font-size:clamp(42px,7.3vw,106px);margin:0 auto 16px}
+#canvas[dir=rtl] #page-home .hero-content .hero-intro{letter-spacing:0;line-height:1.7;max-width:51ch}
+@media(max-width:600px){
+ #canvas #page-home .hero-content .hero-title{font-size:10.25vw;margin:14px auto}
+ #canvas #page-home .hero-content .hero-intro{font-size:16px;max-width:36ch;padding-inline:6px}
+ #canvas #page-home .hero-content .hero-kicker{font-size:10px;gap:12px}
+ #canvas #page-home .hero-content .hero-cta a{padding:9px 13px;font-size:13px}
+ #canvas[dir=rtl] #page-home .hero-content .hero-title{font-size:11.5vw;margin:6px auto 12px}
+ #canvas[dir=rtl] #page-home .hero-content .hero-intro{max-width:32ch}
+ #canvas[dir=rtl] #page-home .hero-content .hero-kicker{font-size:14px}
+}

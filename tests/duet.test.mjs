@@ -21,3 +21,17 @@ test('Duet is attached once to the shared header and footer in each language',()
     assert.ok(count>20);
   }
 });
+
+test('Both homepages keep a single Duet name, the film anchor and the original still',()=>{
+  for (const locale of ['','ar/']) {
+    const home=readFileSync('dist/'+locale+'index.html','utf8');
+    assert.equal(home.match(/id="heroTitle"/g)?.length,1);
+    assert.ok(home.includes(locale?'أميرة <em>عبد الفضيل</em>':'Amira <em>Abdelfadil</em>'));
+    const original=readFileSync(locale+'index.html','utf8').match(/<p class="hero-intro">.*?<\/p>/)[0];
+    assert.ok(home.includes(original));
+    assert.ok(home.includes('href="#work"'));
+    assert.ok(home.includes('href="/'+locale+'about"'));
+    assert.ok(home.includes('id="liveStill"'));
+  }
+  assert.ok(existsSync('dist/assets/duet/aref-ruqaa/ArefRuqaa-Regular.ttf'));
+});
