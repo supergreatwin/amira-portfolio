@@ -1,3 +1,4 @@
+import { icons, masthead, brandedFooter } from './duet.mjs';
 import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -26,7 +27,7 @@ const verificationFile = /^google[a-z0-9]+\.html$/i;
 const approvedShell = JSON.parse(await readFile(join(root, 'approved-shell.json'), 'utf8'));
 const publicPaths = new Set([...((await readFile(join(root, 'sitemap.xml'), 'utf8')).matchAll(/<loc>([^<]+)<\/loc>/g))].map(match => new URL(match[1]).pathname));
 const photoPreviews = JSON.parse(await readFile(join(root, 'assets/optimized/photography/manifest.json'), 'utf8'));
-const assetRevisions = Object.fromEntries(await Promise.all(['work-with-amira.css','writing-article.css','writing-public.js','writing-editor.js','writing-features.css','privacy-controls.js','approved-classic.css','handover.css','approved-classic.js','cms-display.js','cms-route-meta.js','field-notes-native.js','field-notes-native.css','theme-init.js','education-announcement.css','education-announcement.js','days-with-amira.css','days-with-amira.js','days-with-amira-editor.js','days-with-amira-editor.css'].map(async file=>[file,createHash('sha256').update(await readFile(join(root,file))).digest('hex').slice(0,12)])));
+const assetRevisions = Object.fromEntries(await Promise.all(['duet.css','work-with-amira.css','writing-article.css','writing-public.js','writing-editor.js','writing-features.css','privacy-controls.js','approved-classic.css','handover.css','approved-classic.js','cms-display.js','cms-route-meta.js','field-notes-native.js','field-notes-native.css','theme-init.js','education-announcement.css','education-announcement.js','days-with-amira.css','days-with-amira.js','days-with-amira-editor.js','days-with-amira-editor.css'].map(async file=>[file,createHash('sha256').update(await readFile(join(root,file))).digest('hex').slice(0,12)])));
 
 // Common header for inner pages; preserve deliberately authored photographic home headers.
 // The private educational pages keep their existing Supabase authorization.
@@ -84,7 +85,8 @@ for (const directory of ['', 'ar', 'the-process']) {
         !themedSource.includes('theme.js') ? '<script src="' + prefix + 'theme.js?v=20261120site" defer></script>' : ''
       ].filter(Boolean).join('\n');
       if (themeResources) themedSource = themedSource.replace(/<\/head>/i, themeResources + '\n</head>');
-      if (!themedSource.includes('rel="icon"')) themedSource = themedSource.replace(/<\/head>/i, '<link rel="icon" href="'+prefix+'assets/portrait-title.webp" type="image/webp"></head>');
+      themedSource = themedSource.replace(/<link\b[^>]*rel=["'](?:icon|shortcut icon|apple-touch-icon)["'][^>]*>/gi, '')
+        .replace(/<\/head>/i, icons + '</head>');
     }
     // Preserve the single authored photographic header on all four current homepages.
     // Replacing it with the generic sharedHeader caused opaque/unequal EN/AR headers
@@ -165,7 +167,10 @@ for (const directory of ['', 'ar', 'the-process']) {
       // Generate real inline navigation icons in the HTML (no emoji glyph or runtime dependency).
       const menuArrow='<svg class="amira-menu-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="'+(ar?'M17 17 7 7m10 0H7v10':'M7 17 17 7M7 7h10v10')+'"/></svg>';
       newHeader=newHeader.replace(/<nav\b[^>]*id="siteMenu"[^>]*>[\s\S]*?<\/nav>/i,menu=>menu.replace(/<a\b[^>]*>[\s\S]*?<\/a>/gi,link=>link.replace(/<\/a>$/i,menuArrow+'</a>')));
-      html = html.replace(/<header\b[\s\S]*?<\/header>/i,newHeader);
+      const signature = masthead(ar);
+      newHeader = newHeader.replace(/(<a\b[^>]*class="brand"[^>]*>)[^<]*(<\/a>)/, '$1'+signature+'$2');
+      html = html.replace(/<header\b[\s\S]*?<\/header>/i,newHeader)
+        .replace(/(<span class="education-announcement__brand">)[^<]*(<\/span>)/, '$1'+signature+'$2');
       html = html.replace(/<div class="nav-foot">([\s\S]*?)<span>(©[^<]*)<\/span>/g,'<div class="nav-foot">$1<span dir="ltr">$2</span>');
       if(file==='index.html'){
         html=html.replace(/(<button\b[^>]*id="filmDialogNext")/,'<span id="filmDialogPosition" dir="ltr" role="status" aria-live="polite" aria-atomic="true"></span><button type="button" class="film-next" id="filmDialogPrevious">'+(ar?'→ السابق':'← Previous')+'</button>$1');
@@ -177,7 +182,7 @@ for (const directory of ['', 'ar', 'the-process']) {
       }
       if(ar)html=html.replaceAll('aria-label="Featured sections"','aria-label="الأقسام الرئيسية"')
         .replaceAll('aria-label="Site navigation"','aria-label="التنقل في الموقع"');
-      html = html.replace(/<footer\b[\s\S]*?<\/footer>/i,approvedShell.footers[ar?'ar':'en']);
+      html = html.replace(/<footer\b[\s\S]*?<\/footer>/i,brandedFooter(approvedShell.footers[ar?'ar':'en'], ar));
       // Compact accessible return control; preserve the existing scroll handler.
       if (!/^(?:editorial|content-studio|education-studio)\.html$/.test(file)) {
         html = html.replace(/<button\b([^>]*\bid="scrollTop"[^>]*)>[\s\S]*?<\/button>/gi, (_, attrs) => '<button'+attrs.replace(/\saria-label="[^"]*"/g,'')+' aria-label="'+(ar?'العودة إلى أعلى الصفحة':'Back to top')+'" title="'+(ar?'العودة إلى أعلى الصفحة':'Back to top')+'">↑</button>');
@@ -208,6 +213,7 @@ for (const directory of ['', 'ar', 'the-process']) {
       for (const [asset,hash] of Object.entries(assetRevisions)) html=html.replaceAll(asset+'"',asset+'?v='+hash+'"');
     }
     if (isDocument && (directory === '' || directory === 'ar')) {
+      if (html.includes('duet-masthead')) html = html.replace(/<\/head>/i, '<link rel="stylesheet" href="/duet.css?v='+assetRevisions['duet.css']+'"></head>');
       html = applyPublicMetadata(html, file, directory === 'ar', existsSync(join(root, directory === 'ar' ? '' : 'ar', file)));
       html = applySocialPreview(html, file, directory === 'ar');
       html = directPublicLinks(html, path, publicPaths);
@@ -256,11 +262,12 @@ await writeFile(join(dist, '404.html'), `<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Page not found | Amira Abdelfadil</title>
-<link rel="icon" href="/assets/portrait-title.webp" type="image/webp">
+${icons}
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
 <main class="shell section inner-page">
+  <a href="/"><img width="210" height="48" src="/assets/duet/signature.png" alt="Amira Abdelfadil"></a>
   <h1>Page not found</h1>
   <p><a href="/">Back to Amira’s portfolio</a></p>
   <p lang="ar" dir="rtl"><a href="/ar/">العودة إلى أعمال أميرة</a></p>
